@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Our Madrid Guide — Calle Fuencarral</title>
+  <title>Madrid Guest Guide — Fuencarral 17</title>
 
-  <!-- Google Fonts: Playfair Display & Inter -->
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -17,18 +17,18 @@
       theme: {
         extend: {
           colors: {
-            alabaster: '#FAF8F5',
-            terracotta: '#C85A32',
-            terracottaDark: '#A84623',
-            saffron: '#D99B26',
-            navy: '#1A233A',
-            navyLight: '#263354',
-            olive: '#4A6B5D',
-            sand: '#EFEAE1',
+            alabaster: '#FAF7F2',
+            cream: '#F3EDE2',
+            terracotta: '#C84B31',
+            terracottaDark: '#A63A23',
+            navy: '#1B2A4A',
+            navyLight: '#283D69',
+            gold: '#C89B3C',
+            sage: '#4D6B59',
           },
           fontFamily: {
             serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
           }
         }
       }
@@ -37,10 +37,10 @@
 
   <style>
     :root {
-      --bg-alabaster: #FAF8F5;
-      --navy: #1A233A;
-      --terracotta: #C85A32;
-      --saffron: #D99B26;
+      --bg-alabaster: #FAF7F2;
+      --navy: #1B2A4A;
+      --terracotta: #C84B31;
+      --gold: #C89B3C;
     }
 
     * {
@@ -52,7 +52,7 @@
       scroll-behavior: smooth;
       background-color: var(--bg-alabaster);
       color: var(--navy);
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     body {
@@ -62,24 +62,24 @@
     }
 
     /* Editorial Card Hover & Photo Zoom */
-    .venue-card {
+    .editorial-card {
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
     }
-    .venue-card:hover {
+    .editorial-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 18px 34px -12px rgba(26, 35, 58, 0.16);
-      border-color: rgba(200, 90, 50, 0.35);
+      box-shadow: 0 20px 36px -14px rgba(27, 42, 74, 0.16);
+      border-color: rgba(200, 75, 49, 0.35);
     }
-    .venue-card img.card-photo {
+    .editorial-card img.card-photo {
       transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .venue-card:hover img.card-photo {
+    .editorial-card:hover img.card-photo {
       transform: scale(1.06);
     }
 
     /* Warm Spanish Offline Fallback Gradient */
     .img-fallback-bg {
-      background: linear-gradient(135deg, #1A233A 0%, #C85A32 62%, #D99B26 100%);
+      background: linear-gradient(135deg, #1B2A4A 0%, #C84B31 60%, #C89B3C 100%);
     }
 
     /* Hide Scrollbars for Pill Strips */
@@ -113,7 +113,7 @@
     body.device-desktop #desktop-sidebar { display: flex; }
     body.device-desktop #tablet-nav { display: none; }
     body.device-desktop #phone-bottom-nav { display: none; }
-    body.device-desktop #app-shell { padding-left: 272px; padding-bottom: 3rem; }
+    body.device-desktop #app-shell { padding-left: 276px; padding-bottom: 3rem; }
     body.device-desktop .adaptive-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -132,9 +132,9 @@
 <body class="device-desktop bg-alabaster text-navy antialiased selection:bg-terracotta/20 selection:text-navy">
 
   <!-- ==================== DESKTOP LEFT SIDEBAR ==================== -->
-  <aside id="desktop-sidebar" class="fixed top-0 left-0 bottom-0 w-[272px] bg-navy text-alabaster flex-col justify-between z-40 border-r border-white/10 shadow-xl">
+  <aside id="desktop-sidebar" class="fixed top-0 left-0 bottom-0 w-[276px] bg-navy text-alabaster flex-col justify-between z-40 border-r border-white/10 shadow-2xl">
     <div class="p-6">
-      <div class="flex items-center gap-3 mb-8">
+      <div class="flex items-center gap-3 mb-7">
         <div class="w-11 h-11 rounded-2xl bg-terracotta flex items-center justify-center shadow-md shrink-0">
           <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 2L11 13"></path>
@@ -142,16 +142,24 @@
           </svg>
         </div>
         <div>
-          <p class="font-serif text-lg font-bold leading-tight text-white" data-i18n="brandTitle">Our Madrid Guide</p>
-          <p class="text-[11px] uppercase tracking-widest text-saffron font-semibold mt-0.5">Calle Fuencarral</p>
+          <p class="font-serif text-lg font-bold leading-tight text-white" data-i18n="brandTitle">Madrid Guest Guide</p>
+          <p class="text-[11px] uppercase tracking-widest text-gold font-semibold mt-0.5">Fuencarral 17</p>
         </div>
       </div>
 
       <nav class="space-y-1.5" id="sidebar-nav-list" aria-label="Main Navigation"></nav>
     </div>
 
-    <div class="p-5 border-t border-white/10 bg-navyLight/40 space-y-3">
-      <button onclick="openSavedDrawer()" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 transition text-sm font-semibold text-white">
+    <div class="p-5 border-t border-white/10 bg-navyLight/35 space-y-2.5">
+      <button onclick="openCartDrawer()" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl bg-gold/20 hover:bg-gold/30 border border-gold/30 transition text-sm font-semibold text-white">
+        <span class="flex items-center gap-2.5">
+          <span>🛍️</span>
+          <span data-i18n="cartTitle">Boutique Cart</span>
+        </span>
+        <span class="cart-count-badge px-2 py-0.5 text-xs rounded-full bg-gold text-navy font-bold">0</span>
+      </button>
+
+      <button onclick="openSavedDrawer()" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 transition text-sm font-semibold text-white">
         <span class="flex items-center gap-2.5">
           <svg class="w-4 h-4 text-terracotta fill-terracotta" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
           <span data-i18n="navSaved">Saved</span>
@@ -159,9 +167,9 @@
         <span class="saved-count-badge px-2 py-0.5 text-xs rounded-full bg-terracotta text-white font-bold">0</span>
       </button>
 
-      <div class="flex items-center justify-between text-xs text-alabaster/70 px-1">
+      <div class="flex items-center justify-between text-xs text-alabaster/70 px-1 pt-1">
         <span data-i18n="madridTimeLabel">Madrid Time</span>
-        <span class="madrid-clock font-mono font-semibold text-saffron">--:--</span>
+        <span class="madrid-clock font-mono font-semibold text-gold">--:--</span>
       </div>
     </div>
   </aside>
@@ -171,8 +179,8 @@
 
     <!-- STICKY TOP HEADER -->
     <header id="top-header" class="sticky top-0 z-30 bg-alabaster/95 backdrop-blur-md border-b border-navy/10">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
-        <div class="flex items-center gap-3">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2.5">
           <div class="w-9 h-9 rounded-xl bg-terracotta flex items-center justify-center text-white shadow-sm lg:hidden">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 2L11 13"></path>
@@ -181,27 +189,35 @@
           </div>
           <div>
             <div class="flex items-center gap-2">
-              <span class="font-serif font-bold text-base sm:text-lg text-navy" data-i18n="brandTitle">Our Madrid Guide</span>
-              <span id="device-mode-badge" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-olive/15 text-olive border border-olive/20">
-                <span class="w-1.5 h-1.5 rounded-full bg-olive"></span>
+              <span class="font-serif font-bold text-base sm:text-lg text-navy" data-i18n="brandTitle">Madrid Guest Guide</span>
+              <span id="device-mode-badge" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sage/15 text-sage border border-sage/25">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
                 <span id="device-mode-text">Desktop</span>
               </span>
             </div>
-            <p class="text-[11px] text-navy/60 hidden sm:block" data-i18n="headerSub">Calle Fuencarral • Central Madrid Guest Concierge</p>
+            <p class="text-[11px] text-navy/60 hidden sm:block" data-i18n="headerSub">Calle Fuencarral 17 • Curated Concierge & Boutique</p>
           </div>
         </div>
 
-        <div class="flex items-center gap-2 sm:gap-3">
-          <!-- 4-Language Toggle -->
-          <div class="inline-flex items-center bg-sand p-1 rounded-xl border border-navy/10" role="group" aria-label="Language Switcher">
-            <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">EN</button>
-            <button onclick="setLanguage('es')" data-lang-btn="es" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">ES</button>
-            <button onclick="setLanguage('de')" data-lang-btn="de" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">DE</button>
-            <button onclick="setLanguage('zh')" data-lang-btn="zh" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">中文</button>
+        <div class="flex items-center gap-2">
+          <!-- 6-Language Toggle -->
+          <div class="inline-flex items-center bg-cream p-1 rounded-xl border border-navy/10 overflow-x-auto no-scrollbar" role="group" aria-label="Language Switcher">
+            <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">EN</button>
+            <button onclick="setLanguage('es')" data-lang-btn="es" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">ES</button>
+            <button onclick="setLanguage('fr')" data-lang-btn="fr" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">FR</button>
+            <button onclick="setLanguage('de')" data-lang-btn="de" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">DE</button>
+            <button onclick="setLanguage('ru')" data-lang-btn="ru" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">RU</button>
+            <button onclick="setLanguage('zh')" data-lang-btn="zh" class="lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition">中文</button>
           </div>
 
+          <!-- Cart Button -->
+          <button onclick="openCartDrawer()" class="relative px-2.5 py-1.5 rounded-xl bg-white border border-navy/10 hover:border-gold/60 shadow-xs transition flex items-center gap-1" aria-label="Boutique Cart">
+            <span class="text-sm">🛍️</span>
+            <span class="cart-count-badge text-xs font-bold text-navy">0</span>
+          </button>
+
           <!-- Saved Drawer Button -->
-          <button onclick="openSavedDrawer()" class="relative px-3 py-2 rounded-xl bg-white border border-navy/10 hover:border-terracotta/40 shadow-sm transition flex items-center gap-1.5" aria-label="Saved Favorites">
+          <button onclick="openSavedDrawer()" class="relative px-2.5 py-1.5 rounded-xl bg-white border border-navy/10 hover:border-terracotta/50 shadow-xs transition flex items-center gap-1" aria-label="Saved Favorites">
             <svg class="w-4 h-4 text-terracotta fill-terracotta" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
             <span class="saved-count-badge text-xs font-bold text-navy">0</span>
           </button>
@@ -217,7 +233,7 @@
   </div>
 
   <!-- ==================== PHONE FIXED BOTTOM NAVIGATION ==================== -->
-  <nav id="phone-bottom-nav" class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-navy/10 px-2 py-1.5 justify-around items-center shadow-[0_-4px_20px_rgba(26,35,58,0.08)]" aria-label="Mobile Navigation"></nav>
+  <nav id="phone-bottom-nav" class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-navy/10 px-1.5 py-1.5 justify-around items-center shadow-[0_-4px_20px_rgba(27,42,74,0.08)]" aria-label="Mobile Navigation"></nav>
 
   <!-- ==================== SAVED FAVORITES DRAWER ==================== -->
   <div id="saved-drawer" class="fixed inset-0 z-50 hidden">
@@ -236,7 +252,27 @@
     </div>
   </div>
 
-  <!-- ==================== VENUE DETAIL MODAL ==================== -->
+  <!-- ==================== BOUTIQUE CART & CHECKOUT DRAWER ==================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCartDrawer()" class="absolute inset-0 bg-navy/55 backdrop-blur-xs"></div>
+    <div class="absolute top-0 right-0 bottom-0 w-full max-w-md bg-alabaster shadow-2xl flex flex-col border-l border-navy/10">
+      <div class="p-5 bg-navy text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-xl">🛍️</span>
+          <div>
+            <h2 class="font-serif text-xl font-bold leading-tight" data-i18n="cartTitle">Boutique Cart</h2>
+            <p class="text-[11px] text-gold font-medium" data-i18n="deliveredByKeyHost">Delivered by The Key Host • Fuencarral 17</p>
+          </div>
+        </div>
+        <button onclick="closeCartDrawer()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition" aria-label="Close">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="cart-drawer-body" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- ==================== VENUE / ORDER DETAIL MODAL ==================== -->
   <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
     <div onclick="closeModal()" class="absolute inset-0 bg-navy/65 backdrop-blur-xs"></div>
     <div id="detail-modal-card" class="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-navy/10 max-h-[90vh] flex flex-col fade-in"></div>
@@ -250,11 +286,56 @@
   <!-- ==================== APPLICATION SCRIPT ==================== -->
   <script>
     // =========================================================================
-    // 1. IMAGE HELPER & SMART OFFLINE FALLBACK
+    // 1. WIKIPEDIA AUTHENTIC PHOTO LOADER + DISH/ITEM-ACCURATE FALLBACKS
     // =========================================================================
     const U = (id, w = 800) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+    const WIKI_CACHE_KEY = 'madrid_guide_wiki_img_v1';
+    const wikiCache = JSON.parse(localStorage.getItem(WIKI_CACHE_KEY) || '{}');
+    const wikiInFlight = {};
 
-    // Smoothly replaces any unreachable photo with a warm Spanish terracotta/navy/gold gradient + icon
+    async function fetchWikiImage(wikiKey) {
+      if (!wikiKey) return null;
+      if (wikiCache[wikiKey]) return wikiCache[wikiKey];
+      if (wikiInFlight[wikiKey]) return wikiInFlight[wikiKey];
+
+      const [lang, ...rest] = wikiKey.split(':');
+      const title = rest.join(':');
+      const url = `https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`;
+
+      wikiInFlight[wikiKey] = fetch(url)
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+          const src = data && ((data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source));
+          if (src) {
+            // Upgrade Wikipedia thumbnail width for crisp display
+            const highRes = src.replace(/\/\d+px-/, '/900px-');
+            wikiCache[wikiKey] = highRes;
+            try { localStorage.setItem(WIKI_CACHE_KEY, JSON.stringify(wikiCache)); } catch (e) {}
+            return highRes;
+          }
+          return null;
+        })
+        .catch(() => null);
+
+      return wikiInFlight[wikiKey];
+    }
+
+    function hydrateWikiImages() {
+      document.querySelectorAll('img[data-wiki]').forEach(img => {
+        const key = img.getAttribute('data-wiki');
+        if (!key) return;
+        if (wikiCache[key]) {
+          if (img.src !== wikiCache[key]) img.src = wikiCache[key];
+          return;
+        }
+        fetchWikiImage(key).then(src => {
+          if (src && document.body.contains(img)) {
+            img.src = src;
+          }
+        });
+      });
+    }
+
     window.handleImgError = function (imgEl, icon) {
       if (!imgEl || !imgEl.parentElement) return;
       const parent = imgEl.parentElement;
@@ -268,287 +349,359 @@
       }
     };
 
-    const HERO_IMG = U('1539037116277-4db20889f2d4', 1400);
-
     // =========================================================================
-    // 2. INTERNATIONALIZATION (EN, ES, DE, ZH)
+    // 2. 6-LANGUAGE INTERNATIONALIZATION (EN, ES, FR, DE, RU, ZH)
     // =========================================================================
     const I18N = {
       en: {
-        brandTitle: "Our Madrid Guide",
-        headerSub: "Calle Fuencarral • Central Madrid Guest Concierge",
-        devicePhone: "Phone",
-        deviceTablet: "Tablet",
-        deviceDesktop: "Desktop",
+        brandTitle: "Madrid Guest Guide",
+        headerSub: "Calle Fuencarral 17 • Curated Concierge & Boutique",
+        devicePhone: "Phone", deviceTablet: "Tablet", deviceDesktop: "Desktop",
         madridTimeLabel: "Madrid Time",
-        navEat: "Explore & Eat",
-        navNight: "Nightlife",
-        navSights: "Sights & Culture",
-        navExp: "Experiences",
-        navTrips: "Day Trips",
-        navSaved: "Saved",
+        navEat: "Explore & Eat", navNight: "Nightlife", navSights: "Sights & Culture",
+        navExp: "Experiences", navBoutique: "Boutique", navTrips: "Day Trips", navSaved: "Saved",
         savedTitle: "Saved Favorites",
         savedEmpty: "Tap the heart on any restaurant, bar, museum, or landmark to build your personal Madrid shortlist.",
         savedRemove: "Remove",
-        heroBadge: "Calle Fuencarral • Made with Love",
-        heroTitle: "Our Madrid Guide",
-        heroSubtitle: "Explore an authentic, vibrant Madrid—from centenary tapas taverns and conceptual cafes to world-class museums and hidden corners.",
-        essentialsTitle: "Guest Essentials",
-        essMealTitle: "Spanish Meal Times",
-        essMealDesc: "Lunch 14:00–16:00 • Dinner 21:00–23:00. Kitchens often close 16:30–20:00.",
-        essMetroTitle: "Walking & Metro",
-        essMetroDesc: "Walk to Chueca, Malasaña, Gran Vía & Sol. Metro: Tribunal, Bilbao & Gran Vía.",
-        essEmergTitle: "Emergency & 24h Pharmacy",
-        essEmergDesc: "Dial 112 for emergencies. Look for glowing green crosses for 24h Farmacias.",
-        essTipTitle: "Tap Water & Tipping",
-        essTipDesc: "Madrid tap water is famously pure. Tipping isn't mandatory; 5–10% is appreciated.",
-        searchPlaceholder: "Search all Madrid restaurants, bars, museums, or streets...",
+        heroBadge: "Calle Fuencarral 17 • Made with Love",
+        heroTitle: "Madrid Guest Guide",
+        heroSubtitle: "Explore an authentic, vibrant Madrid—from centenary tapas taverns and conceptual cafes to world-class museums, 7-floor clubs, and in-apartment boutique delivery.",
+        essMealTitle: "Spanish Meal Times", essMealDesc: "Lunch 14:00–16:00 • Dinner 21:00–23:00. Kitchens often close 16:30–20:00.",
+        essMetroTitle: "Walking & Metro", essMetroDesc: "Walk to Chueca, Malasaña, Gran Vía & Sol. Metro: Gran Vía, Tribunal & Chueca.",
+        essEmergTitle: "Emergency & Pharmacy", essEmergDesc: "Dial 112 for emergencies. Glowing green crosses mark 24h Farmacias.",
+        essTipTitle: "Tap Water & Tipping", essTipDesc: "Madrid tap water is famously pure. Tipping isn't mandatory; 5–10% is appreciated.",
+        searchPlaceholder: "Search all Madrid restaurants, bars, museums, clubs, or streets...",
         searchResultsTitle: "Search Results Across Entire Guide",
-        catAll: "All Dining",
-        catTypical: "Typical Bars",
-        catDietary: "Dietary & Healthy",
-        catAsian: "Asian & Chinese",
-        catMexican: "Mexican",
-        catItalian: "Italian",
-        catCoffee: "Specialty Coffee",
-        nightTitle: "Nightlife & Drinks",
-        nightSub: "Cocktail bars, authentic flamenco, live Art Deco jazz, and iconic Madrid clubs.",
-        catNightAll: "All Nightlife",
-        catCocktails: "Cocktails & Bars",
-        catClubs: "Clubs & Live Music",
-        sightsTitle: "Sights, Culture & Shopping",
-        sightsSub: "Iconic landmarks, world-class museums, avant-garde art spaces, and Madrid's best shopping streets.",
-        landmarksHeading: "Must-See Landmarks",
-        cultureHeading: "Space for Culture",
-        shoppingHeading: "Shopping Neighborhoods",
-        expTitle: "Experiences, Events & Cooking",
-        expSub: "Check off classic Madrid rituals, book paella cooking classes, or unwind at Arab thermal baths.",
-        bucketHeading: "Interactive Madrid Bucket List",
-        eventsHeading: "Local Events & Tickets",
-        cookingHeading: "Cooking Classes & Food Tours",
-        wellnessHeading: "Wellness, Swimming & Saunas",
-        tripsTitle: "Easy Day Trips from Madrid",
-        tripsSub: "UNESCO medieval cities just 30 to 90 minutes away by Renfe train.",
-        openMaps: "Open in Google Maps",
-        callNow: "Call",
-        visitSite: "Website",
-        bookTickets: "Explore / Book",
+        catAll: "All Dining", catTypical: "Typical Bars", catDietary: "Dietary & Healthy",
+        catAsian: "Asian & Chinese", catMexican: "Mexican", catItalian: "Italian", catCoffee: "Coffee & Brunch",
+        nightTitle: "Drinks & Nightlife", nightSub: "Cocktail bars, authentic flamenco, Art Deco jazz, and Madrid's iconic 7-floor megaclub.",
+        catNightAll: "All Nightlife", catCocktails: "Cocktails & Bars", catClubs: "Clubs & Live Music",
+        sightsTitle: "Sights, Culture & Shopping", sightsSub: "Iconic landmarks, world-class museums, avant-garde art centers, and top shopping streets.",
+        landmarksHeading: "Must-See Landmarks", cultureHeading: "Space for Culture", shoppingHeading: "Shopping Neighborhoods",
+        expTitle: "Experiences, Events & Cooking", expSub: "Check off classic Madrid rituals, book paella classes, or browse live events.",
+        bucketHeading: "Interactive Madrid Bucket List", eventsHeading: "Local Events & Tickets", cookingHeading: "Cooking Classes & Food Tours",
+        tripsTitle: "Easy Day Trips from Madrid", tripsSub: "UNESCO medieval cities just 30 to 90 minutes away by Renfe train.",
+        boutiqueBadge: "Procured & Delivered by The Key Host",
+        boutiqueTitle: "Apartment Boutique & Madrid Merch",
+        boutiqueSubtitle: "Delivered directly to Calle Fuencarral 17 by our co-hosts, The Key Host — skip the souvenir lines & heavy bags.",
+        bCatAll: "All Items", bCatWine: "Wines & Drinks", bCatGourmet: "Gourmet & Cheeses", bCatMerch: "Madrid Merch", bCatArt: "Local Art Prints",
+        addToCart: "Add to Cart", addedToCart: "Added to Boutique Cart",
+        cartTitle: "Boutique Cart", deliveredByKeyHost: "Delivered by The Key Host • Fuencarral 17",
+        cartEmpty: "Your boutique cart is empty. Add wines, cheeses, or Madrid keepsakes for direct apartment delivery.",
+        deliveryTimingLabel: "Delivery Timing",
+        delOpt1: "Pre-Arrival Setup (Waiting in apartment / chilled in fridge)",
+        delOpt2: "Same-Day Evening Delivery (6:00–8:00 PM)",
+        delOpt3: "Next-Morning Drop-off (10:00 AM–12:00 PM)",
+        guestNameLabel: "Guest Name", stayDatesLabel: "Stay Dates (e.g. Oct 12–16)", specialReqLabel: "Special Request (e.g. chill wine, gift wrap)",
+        totalLabel: "Total",
+        btnWhatsapp: "Send Order via WhatsApp to The Key Host",
+        btnCopyAirbnb: "Copy Order for Airbnb Message",
+        btnDemoOrder: "Submit Demo Order",
+        copiedOrder: "Order copied! Paste it into your Airbnb chat.",
+        orderConfirmedTitle: "Order Request Prepared!",
+        orderConfirmedDesc: "Thank you! The Key Host will confirm availability and deliver your items directly to Calle Fuencarral 17.",
+        hostCalcToggle: "Host / Co-Host Payout Calculator (20% The Key Host)",
+        hostCalcCartTotal: "Current Cart Gross Value",
+        hostCalcKeyHost: "The Key Host Commission (20%)",
+        hostCalcOwnerNet: "Owner / Procurement Balance (80%)",
+        sizeLabel: "Size",
+        openMaps: "Open in Google Maps", callNow: "Call", visitSite: "Website", bookTickets: "Explore / Book",
         noResults: "No places match your search. Try another keyword.",
-        addedFav: "Saved to Favorites",
-        removedFav: "Removed from Favorites",
-        addressLabel: "Address",
-        phoneLabel: "Phone",
-        noteNoRes: "No reservations accepted",
-        closeLabel: "Close"
+        addedFav: "Saved to Favorites", removedFav: "Removed from Favorites",
+        addressLabel: "Address", phoneLabel: "Phone", noteNoRes: "No reservations accepted", closeLabel: "Close"
       },
       es: {
-        brandTitle: "Nuestra Guía de Madrid",
-        headerSub: "Calle Fuencarral • Guía para Huéspedes en el Centro",
-        devicePhone: "Móvil",
-        deviceTablet: "Tablet",
-        deviceDesktop: "Escritorio",
+        brandTitle: "Guía de Madrid",
+        headerSub: "Calle Fuencarral 17 • Concierge y Boutique",
+        devicePhone: "Móvil", deviceTablet: "Tablet", deviceDesktop: "Escritorio",
         madridTimeLabel: "Hora en Madrid",
-        navEat: "Explorar y Comer",
-        navNight: "Noche",
-        navSights: "Cultura y Compras",
-        navExp: "Experiencias",
-        navTrips: "Excursiones",
-        navSaved: "Guardados",
+        navEat: "Explorar y Comer", navNight: "Noche", navSights: "Cultura y Compras",
+        navExp: "Experiencias", navBoutique: "Boutique", navTrips: "Excursiones", navSaved: "Guardados",
         savedTitle: "Mis Favoritos",
         savedEmpty: "Toca el corazón en cualquier restaurante, bar, museo o monumento para crear tu lista personal.",
         savedRemove: "Quitar",
-        heroBadge: "Calle Fuencarral • Hecho con Amor",
-        heroTitle: "Nuestra Guía de Madrid",
-        heroSubtitle: "Explora un Madrid auténtico y vibrante: desde tabernas centenarias y cafés conceptuales hasta grandes museos y rincones únicos.",
-        essentialsTitle: "Esenciales para tu Estancia",
-        essMealTitle: "Horarios de Comida",
-        essMealDesc: "Comida 14:00–16:00 • Cena 21:00–23:00. Muchas cocinas cierran de 16:30 a 20:00.",
-        essMetroTitle: "A Pie y en Metro",
-        essMetroDesc: "Camina a Chueca, Malasaña, Gran Vía y Sol. Metro: Tribunal, Bilbao y Gran Vía.",
-        essEmergTitle: "Emergencias y Farmacias",
-        essEmergDesc: "Marca 112 para emergencias. Busca cruces verdes iluminadas para farmacias 24h.",
-        essTipTitle: "Agua y Propinas",
-        essTipDesc: "El agua del grifo es excelente. La propina es opcional; 5–10% se agradece.",
-        searchPlaceholder: "Buscar restaurantes, bares, museos o calles de Madrid...",
+        heroBadge: "Calle Fuencarral 17 • Hecho con Amor",
+        heroTitle: "Guía de Madrid",
+        heroSubtitle: "Explora un Madrid auténtico y vibrante: desde tabernas centenarias y cafés de especialidad hasta grandes museos, discotecas de 7 plantas y entrega boutique en el apartamento.",
+        essMealTitle: "Horarios de Comida", essMealDesc: "Comida 14:00–16:00 • Cena 21:00–23:00. Muchas cocinas cierran 16:30–20:00.",
+        essMetroTitle: "A Pie y en Metro", essMetroDesc: "Camina a Chueca, Malasaña, Gran Vía y Sol. Metro: Gran Vía, Tribunal y Chueca.",
+        essEmergTitle: "Emergencias y Farmacias", essEmergDesc: "Marca 112 para emergencias. Las cruces verdes indican farmacias 24h.",
+        essTipTitle: "Agua y Propinas", essTipDesc: "El agua del grifo es excelente. La propina es opcional; 5–10% se agradece.",
+        searchPlaceholder: "Buscar restaurantes, bares, museos, discotecas o calles...",
         searchResultsTitle: "Resultados en Toda la Guía",
-        catAll: "Todo Gastronomía",
-        catTypical: "Bares Típicos",
-        catDietary: "Saludable y Dietas",
-        catAsian: "Asiática y China",
-        catMexican: "Mexicana",
-        catItalian: "Italiana",
-        catCoffee: "Café de Especialidad",
-        nightTitle: "Copas y Vida Nocturna",
-        nightSub: "Coctelerías, flamenco auténtico, jazz en directo y las mejores discotecas.",
-        catNightAll: "Toda la Noche",
-        catCocktails: "Cócteles y Bares",
-        catClubs: "Clubs y Música",
-        sightsTitle: "Monumentos, Cultura y Compras",
-        sightsSub: "Lugares icónicos, museos de fama mundial, centros culturales y barrios de compras.",
-        landmarksHeading: "Lugares Imprescindibles",
-        cultureHeading: "Espacio para la Cultura",
-        shoppingHeading: "Barrios de Compras",
-        expTitle: "Experiencias, Eventos y Cocina",
-        expSub: "Completa rituales madrileños, reserva clases de paella o relájate en baños árabes.",
-        bucketHeading: "Lista Interactiva de Madrid",
-        eventsHeading: "Eventos Locales y Entradas",
-        cookingHeading: "Clases de Cocina y Tours",
-        wellnessHeading: "Bienestar, Piscinas y Saunas",
-        tripsTitle: "Excursiones desde Madrid",
-        tripsSub: "Ciudades medievales Patrimonio de la Humanidad a 30–90 min en tren Renfe.",
-        openMaps: "Abrir en Google Maps",
-        callNow: "Llamar",
-        visitSite: "Web",
-        bookTickets: "Ver / Reservar",
+        catAll: "Todo Gastronomía", catTypical: "Bares Típicos", catDietary: "Saludable y Dietas",
+        catAsian: "Asiática y China", catMexican: "Mexicana", catItalian: "Italiana", catCoffee: "Café y Brunch",
+        nightTitle: "Copas y Vida Nocturna", nightSub: "Coctelerías, flamenco auténtico, jazz art déco y la mítica discoteca de 7 plantas.",
+        catNightAll: "Toda la Noche", catCocktails: "Cócteles y Bares", catClubs: "Clubs y Música",
+        sightsTitle: "Monumentos, Cultura y Compras", sightsSub: "Lugares icónicos, museos mundiales, centros culturales y barrios de compras.",
+        landmarksHeading: "Lugares Imprescindibles", cultureHeading: "Espacio para la Cultura", shoppingHeading: "Barrios de Compras",
+        expTitle: "Experiencias, Eventos y Cocina", expSub: "Completa rituales madrileños, reserva clases de paella o descubre eventos.",
+        bucketHeading: "Lista Interactiva de Madrid", eventsHeading: "Eventos Locales y Entradas", cookingHeading: "Clases de Cocina y Tours",
+        tripsTitle: "Excursiones desde Madrid", tripsSub: "Ciudades medievales Patrimonio de la Humanidad a 30–90 min en tren Renfe.",
+        boutiqueBadge: "Gestionado y Entregado por The Key Host",
+        boutiqueTitle: "Boutique del Apartamento y Recuerdos",
+        boutiqueSubtitle: "Entregado directamente en Calle Fuencarral 17 por nuestros coanfitriones The Key Host — evita colas y cargar bolsas.",
+        bCatAll: "Todo", bCatWine: "Vinos y Bebidas", bCatGourmet: "Gourmet y Quesos", bCatMerch: "Recuerdos Madrid", bCatArt: "Láminas de Arte",
+        addToCart: "Añadir al Carrito", addedToCart: "Añadido al Carrito Boutique",
+        cartTitle: "Carrito Boutique", deliveredByKeyHost: "Entrega por The Key Host • Fuencarral 17",
+        cartEmpty: "Tu carrito está vacío. Añade vinos, quesos o recuerdos de Madrid con entrega directa en el piso.",
+        deliveryTimingLabel: "Horario de Entrega",
+        delOpt1: "Antes de tu Llegada (Esperando en el piso / frío en nevera)",
+        delOpt2: "Entrega Hoy por la Tarde (18:00–20:00)",
+        delOpt3: "Entrega Mañana por la Mañana (10:00–12:00)",
+        guestNameLabel: "Nombre del Huésped", stayDatesLabel: "Fechas de Estancia", specialReqLabel: "Petición Especial (ej. enfriar vino)",
+        totalLabel: "Total",
+        btnWhatsapp: "Enviar Pedido por WhatsApp a The Key Host",
+        btnCopyAirbnb: "Copiar Pedido para Mensaje Airbnb",
+        btnDemoOrder: "Enviar Pedido Demo",
+        copiedOrder: "¡Pedido copiado! Pégalo en tu chat de Airbnb.",
+        orderConfirmedTitle: "¡Solicitud de Pedido Lista!",
+        orderConfirmedDesc: "¡Gracias! The Key Host confirmará disponibilidad y entregará tu pedido en Calle Fuencarral 17.",
+        hostCalcToggle: "Calculadora de Comisión Anfitrión (20% The Key Host)",
+        hostCalcCartTotal: "Valor Bruto del Carrito Actual",
+        hostCalcKeyHost: "Comisión The Key Host (20%)",
+        hostCalcOwnerNet: "Balance Propietario / Compra (80%)",
+        sizeLabel: "Talla",
+        openMaps: "Abrir en Google Maps", callNow: "Llamar", visitSite: "Web", bookTickets: "Ver / Reservar",
         noResults: "No hay resultados. Prueba con otra palabra.",
-        addedFav: "Añadido a Favoritos",
-        removedFav: "Eliminado de Favoritos",
-        addressLabel: "Dirección",
-        phoneLabel: "Teléfono",
-        noteNoRes: "No se aceptan reservas",
-        closeLabel: "Cerrar"
+        addedFav: "Añadido a Favoritos", removedFav: "Eliminado de Favoritos",
+        addressLabel: "Dirección", phoneLabel: "Teléfono", noteNoRes: "No se aceptan reservas", closeLabel: "Cerrar"
+      },
+      fr: {
+        brandTitle: "Guide de Madrid",
+        headerSub: "Calle Fuencarral 17 • Conciergerie & Boutique",
+        devicePhone: "Mobile", deviceTablet: "Tablette", deviceDesktop: "Bureau",
+        madridTimeLabel: "Heure à Madrid",
+        navEat: "Explorer & Manger", navNight: "Vie Nocturne", navSights: "Culture & Shopping",
+        navExp: "Expériences", navBoutique: "Boutique", navTrips: "Excursions", navSaved: "Favoris",
+        savedTitle: "Mes Favoris",
+        savedEmpty: "Touchez le cœur sur n'importe quel restaurant, bar ou musée pour créer votre sélection personnelle.",
+        savedRemove: "Retirer",
+        heroBadge: "Calle Fuencarral 17 • Fait avec Amour",
+        heroTitle: "Guide de Madrid",
+        heroSubtitle: "Découvrez un Madrid authentique et vibrant : tavernes centenaires, cafés de spécialité, musées majeurs, club sur 7 étages et boutique livrée à l'appartement.",
+        essMealTitle: "Horaires des Repas", essMealDesc: "Déjeuner 14h–16h • Dîner 21h–23h. Les cuisines ferment souvent entre 16h30 et 20h.",
+        essMetroTitle: "À Pied & Métro", essMetroDesc: "À pied vers Chueca, Malasaña, Gran Vía & Sol. Métro : Gran Vía, Tribunal & Chueca.",
+        essEmergTitle: "Urgences & Pharmacies", essEmergDesc: "Composez le 112. Les croix vertes lumineuses signalent les pharmacies 24h/24.",
+        essTipTitle: "Eau & Pourboires", essTipDesc: "L'eau du robinet est excellente. Le pourboire est facultatif (5–10% apprécié).",
+        searchPlaceholder: "Rechercher restaurants, bars, musées, clubs ou rues...",
+        searchResultsTitle: "Résultats dans tout le guide",
+        catAll: "Toute la Cuisine", catTypical: "Bars Typiques", catDietary: "Sain & Régimes",
+        catAsian: "Asiatique & Chinois", catMexican: "Mexicain", catItalian: "Italien", catCoffee: "Café & Brunch",
+        nightTitle: "Verres & Vie Nocturne", nightSub: "Bars à cocktails, flamenco authentique, jazz Art Déco et le célèbre club de 7 étages.",
+        catNightAll: "Toute la Nuit", catCocktails: "Cocktails & Bars", catClubs: "Clubs & Live",
+        sightsTitle: "Monuments, Culture & Shopping", sightsSub: "Sites emblématiques, grands musées, centres d'art et quartiers commerçants.",
+        landmarksHeading: "Incontournables", cultureHeading: "Espace Culture", shoppingHeading: "Quartiers Shopping",
+        expTitle: "Expériences, Événements & Cuisine", expSub: "Cochez les rituels madrilènes, réservez un cours de paella ou consultez l'agenda.",
+        bucketHeading: "Bucket List Interactive de Madrid", eventsHeading: "Événements & Billets", cookingHeading: "Cours de Cuisine & Tours",
+        tripsTitle: "Excursions depuis Madrid", tripsSub: "Cités médiévales UNESCO à 30–90 min en train Renfe.",
+        boutiqueBadge: "Livré par The Key Host",
+        boutiqueTitle: "Boutique de l'Appartement & Souvenirs",
+        boutiqueSubtitle: "Livré directement à Calle Fuencarral 17 par nos co-hôtes The Key Host — évitez les files d'attente et les sacs lourds.",
+        bCatAll: "Tout", bCatWine: "Vins & Boissons", bCatGourmet: "Gourmet & Fromages", bCatMerch: "Souvenirs Madrid", bCatArt: "Affiches d'Art",
+        addToCart: "Ajouter au Panier", addedToCart: "Ajouté au Panier Boutique",
+        cartTitle: "Panier Boutique", deliveredByKeyHost: "Livré par The Key Host • Fuencarral 17",
+        cartEmpty: "Votre panier est vide. Ajoutez vins, fromages ou souvenirs livrés directement à l'appartement.",
+        deliveryTimingLabel: "Horaire de Livraison",
+        delOpt1: "Avant votre Arrivée (Prêt dans l'appartement / au frais)",
+        delOpt2: "Livraison ce Soir (18h00–20h00)",
+        delOpt3: "Livraison Demain Matin (10h00–12h00)",
+        guestNameLabel: "Nom du Voyageur", stayDatesLabel: "Dates du Séjour", specialReqLabel: "Demande Spéciale (ex. vin frais)",
+        totalLabel: "Total",
+        btnWhatsapp: "Envoyer via WhatsApp à The Key Host",
+        btnCopyAirbnb: "Copier pour Message Airbnb",
+        btnDemoOrder: "Valider Commande Démo",
+        copiedOrder: "Commande copiée ! Collez-la dans votre chat Airbnb.",
+        orderConfirmedTitle: "Demande de Commande Prête !",
+        orderConfirmedDesc: "Merci ! The Key Host confirmera la disponibilité et livrera directement au Calle Fuencarral 17.",
+        hostCalcToggle: "Calculateur Commission Hôte (20% The Key Host)",
+        hostCalcCartTotal: "Valeur Brute du Panier",
+        hostCalcKeyHost: "Commission The Key Host (20%)",
+        hostCalcOwnerNet: "Part Propriétaire / Achat (80%)",
+        sizeLabel: "Taille",
+        openMaps: "Ouvrir dans Google Maps", callNow: "Appeler", visitSite: "Site Web", bookTickets: "Voir / Réserver",
+        noResults: "Aucun résultat trouvé. Essayez un autre mot-clé.",
+        addedFav: "Ajouté aux Favoris", removedFav: "Retiré des Favoris",
+        addressLabel: "Adresse", phoneLabel: "Téléphone", noteNoRes: "Sans réservation", closeLabel: "Fermer"
       },
       de: {
-        brandTitle: "Unser Madrid-Guide",
-        headerSub: "Calle Fuencarral • Gäste-Guide im Zentrum Madrids",
-        devicePhone: "Mobil",
-        deviceTablet: "Tablet",
-        deviceDesktop: "Desktop",
+        brandTitle: "Madrid Gäste-Guide",
+        headerSub: "Calle Fuencarral 17 • Concierge & Boutique",
+        devicePhone: "Mobil", deviceTablet: "Tablet", deviceDesktop: "Desktop",
         madridTimeLabel: "Ortszeit Madrid",
-        navEat: "Essen & Entdecken",
-        navNight: "Nachtleben",
-        navSights: "Kultur & Shopping",
-        navExp: "Erlebnisse",
-        navTrips: "Ausflüge",
-        navSaved: "Merkliste",
+        navEat: "Essen & Entdecken", navNight: "Nachtleben", navSights: "Kultur & Shopping",
+        navExp: "Erlebnisse", navBoutique: "Boutique", navTrips: "Ausflüge", navSaved: "Merkliste",
         savedTitle: "Gespeicherte Favoriten",
         savedEmpty: "Tippe auf das Herz bei Restaurants, Bars oder Museen, um deine persönliche Liste zu erstellen.",
         savedRemove: "Entfernen",
-        heroBadge: "Calle Fuencarral • Mit Liebe gemacht",
-        heroTitle: "Unser Madrid-Guide",
-        heroSubtitle: "Entdecke das authentische Madrid – von historischen Tapas-Tavernen und Spezialitäten-Cafés bis zu Weltklasse-Museen.",
-        essentialsTitle: "Wichtige Tipps",
-        essMealTitle: "Spanische Essenszeiten",
-        essMealDesc: "Mittag 14:00–16:00 • Abend 21:00–23:00. Küchen schließen oft 16:30–20:00.",
-        essMetroTitle: "Zu Fuß & Metro",
-        essMetroDesc: "Zu Fuß nach Chueca, Malasaña, Gran Vía & Sol. Metro: Tribunal, Bilbao, Gran Vía.",
-        essEmergTitle: "Notruf & Apotheken",
-        essEmergDesc: "Notruf 112. Leuchtende grüne Kreuze zeigen 24h-Apotheken (Farmacias).",
-        essTipTitle: "Wasser & Trinkgeld",
-        essTipDesc: "Madrids Leitungswasser ist erstklassig. 5–10% Trinkgeld bei gutem Service.",
-        searchPlaceholder: "Restaurants, Bars, Museen oder Straßen durchsuchen...",
+        heroBadge: "Calle Fuencarral 17 • Mit Liebe gemacht",
+        heroTitle: "Madrid Gäste-Guide",
+        heroSubtitle: "Entdecke das authentische Madrid – von historischen Tapas-Tavernen über Weltklasse-Museen und den 7-stöckigen Club bis zur Boutique-Lieferung ins Apartment.",
+        essMealTitle: "Spanische Essenszeiten", essMealDesc: "Mittag 14:00–16:00 • Abend 21:00–23:00. Küchen schließen oft 16:30–20:00.",
+        essMetroTitle: "Zu Fuß & Metro", essMetroDesc: "Zu Fuß nach Chueca, Malasaña, Gran Vía & Sol. Metro: Gran Vía, Tribunal, Chueca.",
+        essEmergTitle: "Notruf & Apotheken", essEmergDesc: "Notruf 112. Leuchtende grüne Kreuze zeigen 24h-Apotheken.",
+        essTipTitle: "Wasser & Trinkgeld", essTipDesc: "Madrids Leitungswasser ist erstklassig. 5–10% Trinkgeld bei gutem Service.",
+        searchPlaceholder: "Restaurants, Bars, Museen, Clubs oder Straßen durchsuchen...",
         searchResultsTitle: "Suchergebnisse im gesamten Guide",
-        catAll: "Alle Lokale",
-        catTypical: "Typische Bars",
-        catDietary: "Gesund & Diät",
-        catAsian: "Asiatisch & China",
-        catMexican: "Mexikanisch",
-        catItalian: "Italienisch",
-        catCoffee: "Specialty Coffee",
-        nightTitle: "Nachtleben & Drinks",
-        nightSub: "Cocktailbars, authentischer Flamenco, Live-Jazz und legendäre Clubs.",
-        catNightAll: "Alles Nachtleben",
-        catCocktails: "Cocktails & Bars",
-        catClubs: "Clubs & Live-Musik",
-        sightsTitle: "Sehenswürdigkeiten & Kultur",
-        sightsSub: "Wahrzeichen, Weltklasse-Museen, moderne Kulturzentren und Shopping-Viertel.",
-        landmarksHeading: "Must-See Wahrzeichen",
-        cultureHeading: "Raum für Kultur",
-        shoppingHeading: "Shopping-Viertel",
-        expTitle: "Erlebnisse, Events & Kochkurse",
-        expSub: "Hake Madrid-Klassiker ab, buche Paella-Kochkurse oder entspanne im Hammam.",
-        bucketHeading: "Interaktive Madrid Bucket List",
-        eventsHeading: "Events & Tickets",
-        cookingHeading: "Kochkurse & Food-Touren",
-        wellnessHeading: "Wellness, Schwimmen & Sauna",
-        tripsTitle: "Tagesausflüge ab Madrid",
-        tripsSub: "Mittelalterliche UNESCO-Städte nur 30 bis 90 Zugminuten entfernt.",
-        openMaps: "In Google Maps öffnen",
-        callNow: "Anrufen",
-        visitSite: "Webseite",
-        bookTickets: "Entdecken / Buchen",
+        catAll: "Alle Lokale", catTypical: "Typische Bars", catDietary: "Gesund & Diät",
+        catAsian: "Asiatisch & China", catMexican: "Mexikanisch", catItalian: "Italienisch", catCoffee: "Kaffee & Brunch",
+        nightTitle: "Drinks & Nachtleben", nightSub: "Cocktailbars, authentischer Flamenco, Live-Jazz und Madrids legendärer 7-Etagen-Club.",
+        catNightAll: "Alles Nachtleben", catCocktails: "Cocktails & Bars", catClubs: "Clubs & Live-Musik",
+        sightsTitle: "Sehenswürdigkeiten & Kultur", sightsSub: "Wahrzeichen, Weltklasse-Museen, moderne Kulturzentren und Shopping-Viertel.",
+        landmarksHeading: "Must-See Wahrzeichen", cultureHeading: "Raum für Kultur", shoppingHeading: "Shopping-Viertel",
+        expTitle: "Erlebnisse, Events & Kochkurse", expSub: "Hake Madrid-Klassiker ab, buche Paella-Kochkurse oder entdecke Events.",
+        bucketHeading: "Interaktive Madrid Bucket List", eventsHeading: "Events & Tickets", cookingHeading: "Kochkurse & Food-Touren",
+        tripsTitle: "Tagesausflüge ab Madrid", tripsSub: "Mittelalterliche UNESCO-Städte nur 30 bis 90 Zugminuten entfernt.",
+        boutiqueBadge: "Geliefert von The Key Host",
+        boutiqueTitle: "Apartment-Boutique & Madrid Merch",
+        boutiqueSubtitle: "Direkt an die Calle Fuencarral 17 geliefert von unseren Co-Hosts The Key Host — kein Anstehen, kein Schleppen.",
+        bCatAll: "Alle Artikel", bCatWine: "Weine & Drinks", bCatGourmet: "Gourmet & Käse", bCatMerch: "Madrid Merch", bCatArt: "Kunstdrucke",
+        addToCart: "In den Warenkorb", addedToCart: "Zum Boutique-Warenkorb hinzugefügt",
+        cartTitle: "Boutique-Warenkorb", deliveredByKeyHost: "Lieferung durch The Key Host • Fuencarral 17",
+        cartEmpty: "Dein Warenkorb ist leer. Wähle Weine, Käse oder Madrid-Souvenirs zur direkten Lieferung.",
+        deliveryTimingLabel: "Lieferzeitpunkt",
+        delOpt1: "Vor Anreise (Wartet im Apartment / gekühlt im Kühlschrank)",
+        delOpt2: "Heute Abend (18:00–20:00 Uhr)",
+        delOpt3: "Morgen Vormittag (10:00–12:00 Uhr)",
+        guestNameLabel: "Name des Gastes", stayDatesLabel: "Reisedaten", specialReqLabel: "Sonderwunsch (z.B. Wein kühlen)",
+        totalLabel: "Gesamt",
+        btnWhatsapp: "Bestellung per WhatsApp an The Key Host",
+        btnCopyAirbnb: "Für Airbnb-Nachricht kopieren",
+        btnDemoOrder: "Demo-Bestellung absenden",
+        copiedOrder: "Bestellung kopiert! Einfach im Airbnb-Chat einfügen.",
+        orderConfirmedTitle: "Bestellanfrage erstellt!",
+        orderConfirmedDesc: "Vielen Dank! The Key Host bestätigt die Verfügbarkeit und liefert direkt an die Calle Fuencarral 17.",
+        hostCalcToggle: "Gastgeber / Co-Host Provisionsrechner (20% The Key Host)",
+        hostCalcCartTotal: "Aktueller Warenkorb-Bruttowert",
+        hostCalcKeyHost: "The Key Host Provision (20%)",
+        hostCalcOwnerNet: "Eigentümer / Einkauf Anteil (80%)",
+        sizeLabel: "Größe",
+        openMaps: "In Google Maps öffnen", callNow: "Anrufen", visitSite: "Webseite", bookTickets: "Entdecken / Buchen",
         noResults: "Keine Treffer gefunden. Versuche ein anderes Wort.",
-        addedFav: "Zur Merkliste hinzugefügt",
-        removedFav: "Von der Merkliste entfernt",
-        addressLabel: "Adresse",
-        phoneLabel: "Telefon",
-        noteNoRes: "Keine Reservierungen",
-        closeLabel: "Schließen"
+        addedFav: "Zur Merkliste hinzugefügt", removedFav: "Von der Merkliste entfernt",
+        addressLabel: "Adresse", phoneLabel: "Telefon", noteNoRes: "Keine Reservierungen", closeLabel: "Schließen"
+      },
+      ru: {
+        brandTitle: "Гид по Мадриду",
+        headerSub: "Calle Fuencarral 17 • Консьерж и Бутик",
+        devicePhone: "Телефон", deviceTablet: "Планшет", deviceDesktop: "Компьютер",
+        madridTimeLabel: "Время в Мадриде",
+        navEat: "Еда и Обзор", navNight: "Ночная жизнь", navSights: "Культура",
+        navExp: "Впечатления", navBoutique: "Бутик", navTrips: "Поездки", navSaved: "Избранное",
+        savedTitle: "Избранное",
+        savedEmpty: "Нажмите на сердечко у любого ресторана, бара или музея, чтобы составить свой список.",
+        savedRemove: "Удалить",
+        heroBadge: "Calle Fuencarral 17 • Сделано с любовью",
+        heroTitle: "Гид по Мадриду",
+        heroSubtitle: "Откройте настоящий Мадрид: старинные тапас-бары, спешелти-кофейни, мировые музеи, 7-этажный клуб и доставку сувениров прямо в апартаменты.",
+        essMealTitle: "Время обеда и ужина", essMealDesc: "Обед 14:00–16:00 • Ужин 21:00–23:00. Кухни часто закрыты 16:30–20:00.",
+        essMetroTitle: "Пешком и Метро", essMetroDesc: "Пешком до Chueca, Malasaña, Gran Vía и Sol. Метро: Gran Vía, Tribunal.",
+        essEmergTitle: "Экстренная помощь", essEmergDesc: "Экстренный номер 112. Зеленый крест — круглосуточная аптека (Farmacia).",
+        essTipTitle: "Вода и Чаевые", essTipDesc: "Водопроводная вода в Мадриде очень чистая. Чаевые 5–10% по желанию.",
+        searchPlaceholder: "Поиск ресторанов, баров, музеев, клубов или улиц...",
+        searchResultsTitle: "Результаты поиска по всему гиду",
+        catAll: "Вся еда", catTypical: "Тапас-бары", catDietary: "ЗОЖ и Диеты",
+        catAsian: "Азия и Китай", catMexican: "Мексиканская", catItalian: "Итальянская", catCoffee: "Кофе и Бранч",
+        nightTitle: "Напитки и Ночная жизнь", nightSub: "Коктейльные бары, фламенко, живой джаз и легендарный 7-этажный клуб.",
+        catNightAll: "Вся ночная жизнь", catCocktails: "Коктейли и Бары", catClubs: "Клубы и Музыка",
+        sightsTitle: "Достопримечательности и Культура", sightsSub: "Знаковые места, великие музеи, арт-центры и лучшие улицы для шопинга.",
+        landmarksHeading: "Главные места", cultureHeading: "Пространство культуры", shoppingHeading: "Шопинг-кварталы",
+        expTitle: "Впечатления, События и Кулинария", expSub: "Отмечайте классику Мадрида, бронируйте мастер-классы по паэлье и концерты.",
+        bucketHeading: "Чек-лист Мадрида", eventsHeading: "Афиша и Билеты", cookingHeading: "Мастер-классы и Гастротуры",
+        tripsTitle: "Однодневные поездки", tripsSub: "Средневековые города ЮНЕСКО в 30–90 минутах на поезде Renfe.",
+        boutiqueBadge: "Доставка от The Key Host",
+        boutiqueTitle: "Бутик апартаментов и Сувениры",
+        boutiqueSubtitle: "Доставка прямо на Calle Fuencarral 17 от наших со-хозяев The Key Host — без очередей и тяжелых сумок.",
+        bCatAll: "Все товары", bCatWine: "Вина и Напитки", bCatGourmet: "Сыры и Деликатесы", bCatMerch: "Сувениры", bCatArt: "Арт-принты",
+        addToCart: "В корзину", addedToCart: "Добавлено в корзину бутика",
+        cartTitle: "Корзина бутика", deliveredByKeyHost: "Доставка The Key Host • Fuencarral 17",
+        cartEmpty: "Корзина пуста. Добавьте вина, сыры или сувениры Мадрида с доставкой в квартиру.",
+        deliveryTimingLabel: "Время доставки",
+        delOpt1: "К вашему приезду (Ждет в квартире / охлаждено)",
+        delOpt2: "Сегодня вечером (18:00–20:00)",
+        delOpt3: "Завтра утром (10:00–12:00)",
+        guestNameLabel: "Имя гостя", stayDatesLabel: "Даты проживания", specialReqLabel: "Пожелания (напр. охладить вино)",
+        totalLabel: "Итого",
+        btnWhatsapp: "Отправить заказ в WhatsApp (The Key Host)",
+        btnCopyAirbnb: "Скопировать заказ для чата Airbnb",
+        btnDemoOrder: "Отправить демо-заказ",
+        copiedOrder: "Заказ скопирован! Вставьте его в чат Airbnb.",
+        orderConfirmedTitle: "Запрос на заказ готов!",
+        orderConfirmedDesc: "Спасибо! The Key Host подтвердит наличие и доставит заказ прямо на Calle Fuencarral 17.",
+        hostCalcToggle: "Калькулятор комиссии хозяина (20% The Key Host)",
+        hostCalcCartTotal: "Сумма текущей корзины",
+        hostCalcKeyHost: "Комиссия The Key Host (20%)",
+        hostCalcOwnerNet: "Баланс владельца / закупки (80%)",
+        sizeLabel: "Размер",
+        openMaps: "Открыть в Google Картах", callNow: "Позвонить", visitSite: "Сайт", bookTickets: "Смотреть / Бронь",
+        noResults: "Ничего не найдено. Попробуйте другой запрос.",
+        addedFav: "Добавлено в избранное", removedFav: "Удалено из избранного",
+        addressLabel: "Адрес", phoneLabel: "Телефон", noteNoRes: "Без бронирования", closeLabel: "Закрыть"
       },
       zh: {
         brandTitle: "马德里旅行指南",
-        headerSub: "Calle Fuencarral • 马德里市中心民宿专属指南",
-        devicePhone: "手机",
-        deviceTablet: "平板",
-        deviceDesktop: "电脑",
+        headerSub: "Calle Fuencarral 17 • 专属礼宾与精品店",
+        devicePhone: "手机", deviceTablet: "平板", deviceDesktop: "电脑",
         madridTimeLabel: "马德里时间",
-        navEat: "探索与美食",
-        navNight: "夜生活",
-        navSights: "景点与文化",
-        navExp: "体验与课程",
-        navTrips: "周边一日游",
-        navSaved: "收藏",
+        navEat: "探索与美食", navNight: "夜生活", navSights: "景点与文化",
+        navExp: "体验与课程", navBoutique: "公寓精品店", navTrips: "周边一日游", navSaved: "收藏",
         savedTitle: "我的收藏清单",
         savedEmpty: "点击任意餐厅、酒吧、博物馆或景点上的爱心图标，即可加入您的专属清单。",
         savedRemove: "移除",
-        heroBadge: "Calle Fuencarral • 用心制作",
-        heroTitle: "我们的马德里指南",
-        heroSubtitle: "探索地道而迷人的马德里——从百年传统 Tapas 酒馆、精品咖啡馆到世界级美术馆与隐秘角落。",
-        essentialsTitle: "住宿实用贴士",
-        essMealTitle: "西班牙用餐时间",
-        essMealDesc: "午餐 14:00–16:00 • 晚餐 21:00–23:00。许多厨房 16:30–20:00 休息。",
-        essMetroTitle: "步行与地铁",
-        essMetroDesc: "步行可达 Chueca、Malasaña、Gran Vía 和太阳门。地铁：Tribunal、Bilbao。",
-        essEmergTitle: "紧急电话与药房",
-        essEmergDesc: "紧急情况拨打 112。街头闪烁的绿色十字标志为 24 小时药房。",
-        essTipTitle: "饮用水与小费",
-        essTipDesc: "马德里自来水极佳可直接饮用。小费非强制，满意服务可给 5–10%。",
-        searchPlaceholder: "搜索全部马德里餐厅、酒吧、博物馆或街道...",
+        heroBadge: "Calle Fuencarral 17 • 用心制作",
+        heroTitle: "马德里旅行指南",
+        heroSubtitle: "探索地道而迷人的马德里——从百年 Tapas 酒馆、世界级美术馆、7层传奇夜店，到直送公寓的马德里精选好物。",
+        essMealTitle: "西班牙用餐时间", essMealDesc: "午餐 14:00–16:00 • 晚餐 21:00–23:00。许多厨房 16:30–20:00 休息。",
+        essMetroTitle: "步行与地铁", essMetroDesc: "步行可达 Chueca、Malasaña、Gran Vía 和太阳门。地铁：Gran Vía、Tribunal。",
+        essEmergTitle: "紧急电话与药房", essEmergDesc: "紧急情况拨打 112。绿色十字标志为 24 小时药房。",
+        essTipTitle: "饮用水与小费", essTipDesc: "马德里自来水极佳可直接饮用。小费非强制，5–10% 即可。",
+        searchPlaceholder: "搜索全部马德里餐厅、酒吧、博物馆、夜店或街道...",
         searchResultsTitle: "全指南搜索结果",
-        catAll: "全部美食",
-        catTypical: "传统酒吧",
-        catDietary: "健康与素食",
-        catAsian: "亚洲与中餐",
-        catMexican: "墨西哥菜",
-        catItalian: "意大利菜",
-        catCoffee: "精品咖啡",
-        nightTitle: "夜生活与微醺",
-        nightSub: "创意鸡尾酒、正宗弗拉门戈、复古爵士现场与人气夜店。",
-        catNightAll: "全部夜生活",
-        catCocktails: "鸡尾酒与酒吧",
-        catClubs: "夜店与现场音乐",
-        sightsTitle: "景点、文化与购物",
-        sightsSub: "标志性地标、世界顶级美术馆、先锋艺术空间与热门购物街区。",
-        landmarksHeading: "必看地标景点",
-        cultureHeading: "文化艺术空间",
-        shoppingHeading: "马德里购物街区",
-        expTitle: "地道体验、活动与烹饪课",
-        expSub: "打卡马德里经典日常、预订海鲜饭烹饪课，或在阿拉伯温泉浴场放松身心。",
-        bucketHeading: "马德里互动打卡清单",
-        eventsHeading: "本地活动与门票",
-        cookingHeading: "烹饪课程与美食导览",
-        wellnessHeading: "泳池、桑拿与水疗",
-        tripsTitle: "马德里周边一日游",
-        tripsSub: "搭乘 Renfe 火车 30 至 90 分钟即可抵达世界遗产古城。",
-        openMaps: "在谷歌地图中打开",
-        callNow: "致电",
-        visitSite: "官网",
-        bookTickets: "查看 / 预订",
+        catAll: "全部美食", catTypical: "传统酒吧", catDietary: "健康与素食",
+        catAsian: "亚洲与中餐", catMexican: "墨西哥菜", catItalian: "意大利菜", catCoffee: "咖啡与早午餐",
+        nightTitle: "美酒与夜生活", nightSub: "创意鸡尾酒、正宗弗拉门戈、复古爵士现场与标志性7层超级夜店。",
+        catNightAll: "全部夜生活", catCocktails: "鸡尾酒与酒吧", catClubs: "夜店与现场音乐",
+        sightsTitle: "景点、文化与购物", sightsSub: "标志性地标、世界顶级美术馆、先锋艺术空间与热门购物街区。",
+        landmarksHeading: "必看地标景点", cultureHeading: "文化艺术空间", shoppingHeading: "马德里购物街区",
+        expTitle: "地道体验、活动与烹饪课", expSub: "打卡马德里经典日常、预订海鲜饭烹饪课或浏览当地演出。",
+        bucketHeading: "马德里互动打卡清单", eventsHeading: "本地活动与门票", cookingHeading: "烹饪课程与美食导览",
+        tripsTitle: "马德里周边一日游", tripsSub: "搭乘 Renfe 火车 30 至 90 分钟即可抵达世界遗产古城。",
+        boutiqueBadge: "由 The Key Host 采购并直送公寓",
+        boutiqueTitle: "公寓精品店与马德里精选好物",
+        boutiqueSubtitle: "由我们的联合房东 The Key Host 直接配送至 Calle Fuencarral 17——省去排队与拎重袋的烦恼。",
+        bCatAll: "全部商品", bCatWine: "美酒佳酿", bCatGourmet: "奶酪与火腿", bCatMerch: "马德里纪念品", bCatArt: "本地艺术版画",
+        addToCart: "加入购物车", addedToCart: "已加入精品购物车",
+        cartTitle: "精品购物车", deliveredByKeyHost: "The Key Host 配送 • Fuencarral 17",
+        cartEmpty: "购物车为空。挑选红酒、奶酪或马德里纪念品，享受直送公寓服务。",
+        deliveryTimingLabel: "配送时间选择",
+        delOpt1: "入住前备好（已放公寓 / 红酒冰镇于冰箱）",
+        delOpt2: "当日傍晚配送（18:00–20:00）",
+        delOpt3: "次日上午配送（10:00–12:00）",
+        guestNameLabel: "客人姓名", stayDatesLabel: "入住日期", specialReqLabel: "特殊备注（如：冰镇红酒、礼品包装）",
+        totalLabel: "总计",
+        btnWhatsapp: "通过 WhatsApp 发送订单给 The Key Host",
+        btnCopyAirbnb: "复制订单用于 Airbnb 聊天发送",
+        btnDemoOrder: "提交演示订单",
+        copiedOrder: "订单已复制！请粘贴到 Airbnb 聊天窗口发送。",
+        orderConfirmedTitle: "订单请求已生成！",
+        orderConfirmedDesc: "感谢您的预订！The Key Host 将确认库存并直接配送至 Calle Fuencarral 17。",
+        hostCalcToggle: "房东 / 联合房东佣金计算器（The Key Host 20%）",
+        hostCalcCartTotal: "当前购物车总金额",
+        hostCalcKeyHost: "The Key Host 佣金 (20%)",
+        hostCalcOwnerNet: "房东 / 采购净额 (80%)",
+        sizeLabel: "尺码",
+        openMaps: "在谷歌地图中打开", callNow: "致电", visitSite: "官网", bookTickets: "查看 / 预订",
         noResults: "未找到匹配地点，请尝试其他关键词。",
-        addedFav: "已加入收藏清单",
-        removedFav: "已从收藏清单移除",
-        addressLabel: "地址",
-        phoneLabel: "电话",
-        noteNoRes: "不接受预订",
-        closeLabel: "关闭"
+        addedFav: "已加入收藏清单", removedFav: "已从收藏清单移除",
+        addressLabel: "地址", phoneLabel: "电话", noteNoRes: "不接受预订", closeLabel: "关闭"
       }
     };
 
     // =========================================================================
-    // 3. UNIFIED VENUES ARRAY (EASY TO EDIT `img` URLs LATER)
+    // 3. COMPLETE VENUE DIRECTORY (WIKIPEDIA AUTHENTIC PHOTOS + DISH-MATCHED)
     // =========================================================================
     const VENUES = [
-      // --- TAB 1: DINING — TYPICAL BARS & TAVERNS ---
+      // --- TYPICAL BARS & TAVERNS ---
       {
         id: "din-eusebio", tab: "eat", cat: "typical", icon: "🍺",
         name: "La Esquina de Eusebio",
@@ -559,12 +712,15 @@
         desc: {
           en: "The most famous bar in Puerta del Ángel—order a cold beer and enjoy abundant, generous tapas.",
           es: "El bar más famoso de Puerta del Ángel: pides una caña y disfrutas de tapas súper abundantes.",
+          fr: "Le bar le plus célèbre de Puerta del Ángel : commandez une bière et profitez de tapas très généreuses.",
           de: "Die berühmteste Bar in Puerta del Ángel – bestell ein Bier und genieße reichlich Tapas dazu.",
+          ru: "Самый известный бар в Puerta del Ángel: закажите пиво и наслаждайтесь щедрыми тапас.",
           zh: "Puerta del Ángel 最有名的酒吧，点一杯啤酒就能享用分量十足的 Tapas。"
         }
       },
       {
         id: "din-ardosa", tab: "eat", cat: "typical", icon: "🍷",
+        wiki: "es:Bodega_de_la_Ardosa",
         name: "La Bodega de la Ardosa",
         address: "C/ de Colón, 13, 28004 Madrid",
         phone: "+34 915 214 979",
@@ -573,7 +729,9 @@
         desc: {
           en: "Centenary tapas tavern (1892) with a stellar selection of draft beers, vermouth, and sharing plates.",
           es: "Taberna centenaria (1892) con gran selección de cervezas de barril, vermut y raciones clásicas.",
+          fr: "Taverne centenaire (1892) réputée pour ses bières pression, son vermouth et ses tapas classiques.",
           de: "Traditionsreiche Tapas-Bar (seit 1892) mit Fassbier, Wermut und klassischen Sharing-Plates.",
+          ru: "Старинная таверна (1892) с отличным выбором разливного пива, вермута и классических тапас.",
           zh: "始于1892年的百年传统酒馆，以生啤、苦艾酒和经典西班牙小吃闻名。"
         }
       },
@@ -586,7 +744,9 @@
         desc: {
           en: "Authentic stand-up Malasaña tavern serving vermouth on tap and classic Madrid tapas.",
           es: "Taberna tradicional en Malasaña para tapear de pie, con vermut de grifo y tapas clásicas.",
+          fr: "Taverne traditionnelle debout à Malasaña, célèbre pour son vermouth pression et ses tapas.",
           de: "Authentische Steh-Taverne in Malasaña mit Wermut vom Fass und klassischen Tapas.",
+          ru: "Аутентичная таверна в Malasaña, где пьют разливной вермут стоя с классическими тапас.",
           zh: "马德里为数不多的站立式传统小酒馆，供应桶装苦艾酒和经典小吃。"
         }
       },
@@ -600,7 +760,9 @@
         desc: {
           en: "Young, bustling atmosphere famous for huge plates of patatas bravas, croquettes, and sandwiches with your drink.",
           es: "Ambiente joven y animado, famoso por sus enormes platos de patatas bravas, croquetas y montaditos.",
+          fr: "Ambiance jeune et animée, célèbre pour ses énormes assiettes de patatas bravas et croquettes.",
           de: "Lebhafte Bar mit jungem Publikum und riesigen Tapas-Tellern (Patatas Bravas, Kroketten).",
+          ru: "Оживленный бар с молодежной атмосферой и огромными порциями тапас к каждому напитку.",
           zh: "充满年轻活力的酒馆，点饮品即送超大份辣土豆、炸丸子和三明治。"
         }
       },
@@ -614,7 +776,9 @@
         desc: {
           en: "Traditional Spanish tavern with a seasonal menu, classic tapas, and fine Spanish wines.",
           es: "Comida tradicional española con menú de temporada, tapas clásicas y vinos españoles.",
+          fr: "Cuisine espagnole traditionnelle avec menu de saison, tapas classiques et vins espagnols.",
           de: "Traditionelle spanische Küche mit saisonalem Menü, klassischen Tapas und spanischen Weinen.",
+          ru: "Традиционная испанская таверна с сезонным меню, классическими тапас и испанскими винами.",
           zh: "传统西班牙风味酒馆，提供应季菜肴、经典 Tapas 与西班牙葡萄酒。"
         }
       },
@@ -627,12 +791,15 @@
         desc: {
           en: "Informal corner tapas bar serving typical Madrid dishes like Iberian pork loin, cured cheese, and croquettes.",
           es: "Platos típicos madrileños como lomo ibérico, queso curado y croquetas en una esquina con encanto.",
+          fr: "Bar à tapas convivial servant longe de porc ibérique, fromage affiné et croquettes maison.",
           de: "Gemütliche Eck-Tapas-Bar mit iberischer Schweinelende, gereiftem Käse und Kroketten.",
+          ru: "Уютный угловой тапас-бар с иберийской свининой, выдержанным сыром и крокетами.",
           zh: "街头转角处轻松惬意的 Tapas 酒吧，主打伊比利亚猪里脊、熟成奶酪和炸丸子。"
         }
       },
       {
         id: "din-comercial", tab: "eat", cat: "typical", icon: "🏛️",
+        wiki: "es:Café_Comercial",
         name: "Café Comercial",
         address: "Gta. de Bilbao, 7, Centro, Madrid",
         phone: "+34 910 882 525",
@@ -641,12 +808,15 @@
         desc: {
           en: "Iconic 2-storey bar-restaurant opened in 1887, serving Spanish cuisine with an innovative twist.",
           es: "Icónico café-restaurante de 2 plantas abierto en 1887 con cocina española innovadora.",
+          fr: "Café-restaurant emblématique sur 2 étages ouvert en 1887, cuisine espagnole revisitée.",
           de: "Legendäres zweistöckiges Café-Restaurant (seit 1887) mit moderner spanischer Küche.",
+          ru: "Легендарное двухэтажное кафе-ресторан с 1887 года с современной испанской кухней.",
           zh: "始于1887年的两层地标餐厅，在复古氛围中呈现创意西班牙料理。"
         }
       },
       {
         id: "din-botin", tab: "eat", cat: "typical", icon: "🔥",
+        wiki: "en:Sobrino_de_Botín",
         badge: "Since 1725",
         name: "Sobrino de Botín",
         address: "C/ de Cuchilleros, 17, Centro, Madrid",
@@ -656,12 +826,15 @@
         desc: {
           en: "The oldest restaurant in the world (open since 1725), famous for its wood-fired roast suckling pig.",
           es: "El restaurante más antiguo del mundo (desde 1725), célebre por su cochinillo asado.",
+          fr: "Le plus vieux restaurant du monde (1725), célèbre pour son cochon de lait rôti au feu de bois.",
           de: "Das älteste Restaurant der Welt (seit 1725), berühmt für sein Spanferkel aus dem Holzofen.",
+          ru: "Старейший ресторан в мире (с 1725 года), знаменитый молочным поросенком из дровяной печи.",
           zh: "世界上最古老的餐厅（始于1725年），招牌为木火烤乳猪。"
         }
       },
       {
         id: "din-labra", tab: "eat", cat: "typical", icon: "🐟",
+        wiki: "es:Casa_Labra",
         name: "Casa Labra",
         address: "C/ de Tetuán, 12, Centro, Madrid",
         phone: "+34 915 310 616",
@@ -669,12 +842,14 @@
         desc: {
           en: "Historic tavern near Sol serving local classics—famous for crispy fried cod and cod croquettes.",
           es: "Restaurante tradicional junto a Sol, famoso por su bacalao frito, croquetas y tapas castizas.",
+          fr: "Taverne historique près de Sol, réputée pour sa morue frite croustillante et ses croquettes.",
           de: "Historische Taverne nahe Sol, berühmt für knusprigen Kabeljau und Kabeljau-Kroketten.",
+          ru: "Историческая таверна у площади Соль, знаменитая хрустящей жареной треской и крокетами.",
           zh: "太阳门附近的百年老店，以香脆炸鳕鱼和鳕鱼丸子闻名。"
         }
       },
 
-      // --- TAB 1: DINING — DIETARY & HEALTHY ---
+      // --- DIETARY & HEALTHY ---
       {
         id: "din-superchulo", tab: "eat", cat: "dietary", icon: "🥗",
         badge: "Vegan / Vegetarian",
@@ -684,9 +859,11 @@
         website: "https://superchulorestaurante.com",
         img: U("1512621776951-a57141f2eefd"),
         desc: {
-          en: "Right on Calle Fuencarral! Colourful vegan & vegetarian cuisine including creative pizza and pasta.",
+          en: "Just up Calle Fuencarral! Colourful vegan & vegetarian cuisine including creative pizza and pasta.",
           es: "¡En la misma calle Fuencarral! Cocina vegana y vegetariana llena de color, pizzas y pastas.",
+          fr: "Directement sur Calle Fuencarral ! Cuisine végane et végétarienne colorée, pizzas et pâtes.",
           de: "Direkt in der Calle Fuencarral! Bunte vegane und vegetarische Küche mit Pizza und Pasta.",
+          ru: "Прямо на Calle Fuencarral! Яркая веганская и вегетарианская кухня: пицца, паста и боулы.",
           zh: "就在 Calle Fuencarral 街上！色彩缤纷的纯素与素食餐厅，提供创意披萨与意面。"
         }
       },
@@ -701,7 +878,9 @@
         desc: {
           en: "Beloved 100% gluten-free bakery offering customizable cakes, cupcakes, and cookies.",
           es: "Pastelería 100% sin gluten con tartas, cupcakes y galletas personalizables.",
+          fr: "Pâtisserie 100% sans gluten proposant gâteaux, cupcakes et cookies personnalisables.",
           de: "Beliebte 100% glutenfreie Bäckerei mit Kuchen, Cupcakes und Cookies.",
+          ru: "Популярная 100% безглютеновая кондитерская с капкейками, тортами и печеньем.",
           zh: "100% 无麸质烘焙店，提供定制蛋糕、纸杯蛋糕和手工曲奇。"
         }
       },
@@ -715,12 +894,14 @@
         desc: {
           en: "Fresh, unprocessed, additive-free dishes adapted to gluten-free, vegetarian, vegan, and paleo diets.",
           es: "Comida saludable, fresca y sin aditivos, adaptada a dietas sin gluten, vegana y paleo.",
+          fr: "Plats frais, non transformés et sans additifs, adaptés sans gluten, végan et paléo.",
           de: "Frische, unverarbeitete Gerichte ohne Zusätze – ideal für glutenfrei, vegan & Paleo.",
+          ru: "Свежая здоровая еда без добавок: безглютеновые, веганские и палео блюда.",
           zh: "新鲜无添加的健康轻食，适配无麸质、纯素、素食及原始人饮食。"
         }
       },
 
-      // --- TAB 1: DINING — ASIAN & CHINESE ---
+      // --- ASIAN & CHINESE ---
       {
         id: "din-sumo", tab: "eat", cat: "asian", icon: "🍣",
         name: "Sumo",
@@ -731,7 +912,9 @@
         desc: {
           en: "Popular Japanese & Asian dining spot right at the start of Gran Vía with sushi and hot dishes.",
           es: "Popular restaurante japonés y asiático al principio de Gran Vía con sushi y platos calientes.",
+          fr: "Restaurant japonais et asiatique populaire au début de Gran Vía, sushi et plats chauds.",
           de: "Beliebtes japanisch-asiatisches Restaurant direkt am Anfang der Gran Vía.",
+          ru: "Популярный японский ресторан в начале Gran Vía с суши и горячими блюдами.",
           zh: "位于 Gran Vía 起点的人气日料与亚洲风味餐厅。"
         }
       },
@@ -744,7 +927,9 @@
         desc: {
           en: "Small street-food gem with a rotating menu combining Thailand, Indonesia, Vietnam, and India.",
           es: "Pequeño restaurante de comida callejera que fusiona Tailandia, Indonesia, Vietnam e India.",
+          fr: "Pépite street-food au menu changeant mêlant Thaïlande, Indonésie, Vietnam et Inde.",
           de: "Kleines Street-Food-Juwel mit wechselnder Karte aus Thailand, Indonesien, Vietnam & Indien.",
+          ru: "Уютный ресторан азиатского стрит-фуда: Таиланд, Индонезия, Вьетнам и Индия.",
           zh: "精致的亚洲街头风味小馆，融合泰国、印尼、越南与印度料理。"
         }
       },
@@ -757,7 +942,9 @@
         desc: {
           en: "Innovative Japanese-Peruvian fusion: Wagyu, baos, gyozas, ceviche, tiraditos, and sushi.",
           es: "Innovadora fusión japonesa y peruana: wagyu, baos, gyozas, ceviche, tiraditos y sushi.",
+          fr: "Fusion nippo-péruvienne innovante : Wagyu, baos, gyozas, ceviche, tiraditos et sushi.",
           de: "Innovative japanisch-peruanische Fusionsküche mit Wagyu, Baos, Ceviche und Sushi.",
+          ru: "Инновационный японо-перуанский фьюжн: вагю, бао, гёдза, севиче и суши.",
           zh: "创意日秘融合料理，供应和牛、割包、煎饺、酸橘汁腌鱼与精致寿司。"
         }
       },
@@ -770,7 +957,9 @@
         desc: {
           en: "Japanese cuisine with a Mexican twist, built around a sleek square sushi bar and open kitchen.",
           es: "Cocina japonesa con toque mexicano alrededor de una barra cuadrada con cocina abierta.",
+          fr: "Cuisine japonaise aux touches mexicaines autour d'un bar carré avec cuisine ouverte.",
           de: "Japanische Küche mit mexikanischem Twist rund um eine offene quadratische Sushi-Bar.",
+          ru: "Японская кухня с мексиканским акцентом вокруг открытой квадратной суши-стойки.",
           zh: "融入墨西哥风味的日料餐厅，拥有独特的方形开放式吧台厨房。"
         }
       },
@@ -782,7 +971,9 @@
         desc: {
           en: "Vibrant Asian street food & Japanese flavors right in the Chueca/Fuencarral neighborhood.",
           es: "Sabores asiáticos y comida callejera japonesa en pleno barrio de Chueca.",
+          fr: "Street-food asiatique et saveurs japonaises au cœur du quartier de Chueca.",
           de: "Lebhaftes asiatisches Street Food und japanische Aromen mitten in Chueca.",
+          ru: "Яркий азиатский стрит-фуд и японские вкусы в самом сердце Чуэки.",
           zh: "位于 Chueca 街区的亚洲街头风味与日式简餐小馆。"
         }
       },
@@ -796,7 +987,9 @@
         desc: {
           en: "Steamed Chinese dumplings and fluffy baos in a cozy Malasaña spot with takeaway service.",
           es: "Dumplings chinos al vapor y baos recién hechos en Malasaña, también para llevar.",
+          fr: "Raviolis chinois vapeur et baos moelleux à Malasaña, sur place ou à emporter.",
           de: "Gedämpfte chinesische Dumplings und Baos in Malasaña, auch zum Mitnehmen.",
+          ru: "Китайские пельмени на пару и пышные бао в уютном местечке в Malasaña.",
           zh: "Malasaña 热门中式点心店，主打现蒸小笼包、饺子与松软割包（支持外带）。"
         }
       },
@@ -810,12 +1003,14 @@
         desc: {
           en: "Legendary Chinese restaurant since 1974 in a modern space with lanterns, plants, and green tiles.",
           es: "Mítico restaurante de cocina china desde 1974 en un espacio moderno con farolillos y azulejos.",
+          fr: "Restaurant chinois légendaire depuis 1974 dans un décor moderne de lanternes et plantes.",
           de: "Legendäres chinesisches Restaurant (seit 1974) in modernem Design mit Laternen.",
+          ru: "Легендарный китайский ресторан с 1974 года в стильном интерьере с фонариками.",
           zh: "始于1974年的传奇中餐厅，融合现代灯笼、绿植与绿砖美学。"
         }
       },
 
-      // --- TAB 1: DINING — MEXICAN ---
+      // --- MEXICAN ---
       {
         id: "din-jaguar", tab: "eat", cat: "mexican", icon: "🌮",
         name: "Casa del Jaguar",
@@ -825,7 +1020,9 @@
         desc: {
           en: "Vibrant Mexican kitchen near Ópera serving bold tacos, fresh guacamole, and mezcal cocktails.",
           es: "Vibrante cocina mexicana junto a Ópera con tacos, guacamole y cócteles de mezcal.",
+          fr: "Cuisine mexicaine vibrante près d'Ópera : tacos savoureux, guacamole frais et mezcal.",
           de: "Lebendige mexikanische Küche nahe Ópera mit Tacos, Guacamole und Mezcal-Cocktails.",
+          ru: "Яркий мексиканский ресторан у Оперы: тако, свежий гуакамоле и коктейли с мескалем.",
           zh: "靠近歌剧院的热闹墨西哥餐厅，提供地道塔可与梅斯卡尔鸡尾酒。"
         }
       },
@@ -838,7 +1035,9 @@
         desc: {
           en: "Cult-favorite street tacos just off Gran Vía—fast, authentic, and delicious. Reservations are not accepted.",
           es: "Famosos tacos callejeros junto a Gran Vía, rápidos y auténticos. No se aceptan reservas.",
+          fr: "Tacos de rue cultes près de Gran Vía — rapides et authentiques. Sans réservation.",
           de: "Kultige Street-Tacos nahe Gran Vía – schnell, authentisch und köstlich. Keine Reservierungen.",
+          ru: "Культовые уличные тако рядом с Gran Vía — быстро и очень вкусно. Без брони.",
           zh: "Gran Vía 旁超人气平价街头塔可店，地道美味。注：不接受预订。"
         }
       },
@@ -851,12 +1050,14 @@
         desc: {
           en: "Charcoal-grilled Mexican cuisine with smoky flavours, melted queso fundido, and lively atmosphere.",
           es: "Cocina mexicana al carbón con sabores ahumados, queso fundido y gran ambiente.",
+          fr: "Cuisine mexicaine au charbon de bois, queso fundido fondant et ambiance festive.",
           de: "Mexikanische Holzkohle-Küche mit rauchigen Aromen, Queso Fundido und toller Stimmung.",
+          ru: "Мексиканская кухня на углях с дымным ароматом, расплавленным сыром и живой атмосферой.",
           zh: "主打炭烤风味的墨西哥餐厅，招牌芝士烤锅与烟熏塔可不容错过。"
         }
       },
 
-      // --- TAB 1: DINING — ITALIAN ---
+      // --- ITALIAN ---
       {
         id: "din-nap", tab: "eat", cat: "italian", icon: "🍕",
         name: "NAP Pizzeria",
@@ -866,7 +1067,9 @@
         desc: {
           en: "Casual, lively restaurant specializing in authentic wood-fired Neapolitan pizza.",
           es: "Pizzería informal y auténtica especializada en pizza napolitana al horno de leña.",
+          fr: "Pizzeria conviviale spécialisée dans la véritable pizza napolitaine au feu de bois.",
           de: "Lockere, authentische Pizzeria mit echter neapolitanischer Holzofenpizza.",
+          ru: "Непринужденная пиццерия с настоящей неаполитанской пиццей из дровяной печи.",
           zh: "轻松地道的那不勒斯披萨店，采用窑炉现烤与正宗意大利食材。"
         }
       },
@@ -880,12 +1083,14 @@
         desc: {
           en: "World-class award-winning Neapolitan pizza, daily handmade fresh pasta, and traditional Italian recipes.",
           es: "Pizzería galardonada internacionalmente: pizza napolitana, pasta fresca diaria y recetas tradicionales.",
+          fr: "Pizza napolitaine primée mondialement, pâtes fraîches maison chaque jour et recettes de grand-mère.",
           de: "Weltweit prämierte neapolitanische Pizza, täglich frische Pasta und traditionelle Familienrezepte.",
+          ru: "Титулованная неаполитанская пиццерия со свежей домашней пастой и рецептами итальянских бабушек.",
           zh: "屡获国际大奖的那不勒斯披萨与每日手工新鲜意面，传承意大利祖母配方。"
         }
       },
 
-      // --- TAB 1: DINING — SPECIALTY COFFEE ---
+      // --- SPECIALTY COFFEE & BRUNCH ---
       {
         id: "din-ojala", tab: "eat", cat: "coffee", icon: "🏖️",
         name: "Ojalá Beach Bar",
@@ -894,7 +1099,9 @@
         desc: {
           en: "Charming Malasaña cafe & brunch icon—complete with an indoor sand-floor beach lounge downstairs!",
           es: "Encantador café y brunch en Malasaña, ¡con una playa de arena interior en la planta baja!",
+          fr: "Café brunch emblématique de Malasaña — avec un véritable lounge sur sable au sous-sol !",
           de: "Charmantes Café & Brunch-Lokal in Malasaña – mit einer echten Sandstrand-Lounge im Untergeschoss!",
+          ru: "Очаровательное бранч-кафе в Malasaña с настоящим песчаным пляжем на нижнем этаже!",
           zh: "Malasaña 网红咖啡早午餐店，地下室竟藏着一片室内沙滩休息区！"
         }
       },
@@ -906,7 +1113,9 @@
         desc: {
           en: "Minimalist specialty coffee roaster beloved for silky flat whites and artisanal pastries.",
           es: "Café de especialidad de referencia con bollería artesanal y un diseño cálido y minimalista.",
+          fr: "Torréfacteur minimaliste adoré pour ses flat whites soyeux et ses viennoiseries artisanales.",
           de: "Minimalistisches Specialty-Coffee-Café mit hervorragendem Flat White und frischem Gebäck.",
+          ru: "Минималистичная спешелти-кофейня с идеальным флэт-уайтом и ремесленной выпечкой.",
           zh: "极简风精品咖啡烘焙馆，以丝滑澳白与手工烘焙甜点闻名。"
         }
       },
@@ -918,7 +1127,9 @@
         desc: {
           en: "Picturesque Lavapiés specialty coffee & vegetarian brunch house in a restored 19th-century space.",
           es: "Pintoresco café de especialidad y brunch vegetariano en Lavapiés lleno de encanto.",
+          fr: "Café de spécialité pittoresque et brunch végétarien à Lavapiés dans un lieu historique.",
           de: "Malerisches Specialty-Coffee- und Brunch-Café in Lavapiés mit historischem Charme.",
+          ru: "Живописная кофейня и вегетарианский бранч в Lavapiés в старинном интерьере.",
           zh: "位于 Lavapiés 的人气精品咖啡与素食早午餐馆，空间充满复古艺术感。"
         }
       },
@@ -930,12 +1141,14 @@
         desc: {
           en: "Cozy La Latina specialty coffee bar right by El Rastro—ideal for a morning espresso or pour-over.",
           es: "Acogedora cafetería de especialidad junto a El Rastro, ideal para un café de filtro o espresso.",
+          fr: "Café cosy à La Latina près d'El Rastro, parfait pour un espresso matinal ou un café filtre.",
           de: "Gemütliche Specialty-Coffee-Bar in La Latina direkt am El Rastro – perfekt für den Morgenkaffee.",
+          ru: "Уютная спешелти-кофейня в La Latina рядом с El Rastro — идеально для утреннего эспрессо.",
           zh: "拉丁区 El Rastro 旁的温馨精品咖啡馆，手冲与意式浓缩皆极佳。"
         }
       },
 
-      // --- TAB 2: NIGHTLIFE — COCKTAILS & BARS ---
+      // --- NIGHTLIFE: COCKTAILS & BARS ---
       {
         id: "night-vialactea", tab: "night", cat: "cocktails", icon: "🎸",
         name: "La Vía Láctea",
@@ -944,7 +1157,9 @@
         desc: {
           en: "Where the night begins in Malasaña—legendary 80s rock & indie bar with pool tables and pop-art decor.",
           es: "Donde empieza la noche en Malasaña: mítico bar indie/rock con billar y decoración icónica.",
+          fr: "Là où la nuit commence à Malasaña : bar rock & indie culte des années 80 avec billard.",
           de: "Wo die Nacht in Malasaña beginnt – legendäre 80er-Rock- & Indie-Bar mit Billard.",
+          ru: "Место, где начинается ночь в Malasaña — легендарный инди-рок бар 80-х с бильярдом.",
           zh: "Malasaña 夜生活的起点，传奇的80年代摇滚独立音乐酒吧。"
         }
       },
@@ -956,7 +1171,9 @@
         desc: {
           en: "Classic cocktails in Malasaña, served inside a beautifully restored 19th-century palace.",
           es: "Cócteles clásicos en Malasaña, dentro de un palacete restaurado del siglo XIX.",
+          fr: "Cocktails classiques à Malasaña, servis dans un palais du XIXe siècle restauré.",
           de: "Klassische Cocktails in Malasaña in einem wunderschön restaurierten Gebäude von 1862.",
+          ru: "Классические коктейли в Malasaña в отреставрированном особняке XIX века.",
           zh: "Malasaña 经典复古鸡尾酒吧，坐落于19世纪修复的优雅建筑内。"
         }
       },
@@ -968,7 +1185,9 @@
         desc: {
           en: "Cocktail bar, gastronomy, and great music—just steps from Calle Fuencarral with chill-out vibes.",
           es: "Coctelería, gastronomía y buena música a pocos pasos de Fuencarral.",
+          fr: "Bar à cocktails, gastronomie et bonne musique à deux pas de Calle Fuencarral.",
           de: "Cocktailbar, Gastronomie und gute Musik – nur wenige Schritte von der Calle Fuencarral.",
+          ru: "Коктейль-бар, гастрономия и отличная музыка в паре шагов от Calle Fuencarral.",
           zh: "距 Calle Fuencarral 仅几步之遥，集鸡尾酒、美食与好音乐于一体。"
         }
       },
@@ -981,7 +1200,9 @@
         desc: {
           en: "Authentic live flamenco shows in an intimate, unforgettable Madrid setting.",
           es: "Espectáculos auténticos de flamenco en vivo en un lugar mágico e inolvidable.",
+          fr: "Spectacles de flamenco authentiques en direct dans un cadre madrilène inoubliable.",
           de: "Authentische Live-Flamenco-Shows in unvergesslicher Madrider Atmosphäre.",
+          ru: "Настоящее живое шоу фламенко в камерной и незабываемой атмосфере Мадрида.",
           zh: "近距离感受正宗西班牙现场弗拉门戈表演，震撼难忘。"
         }
       },
@@ -993,7 +1214,9 @@
         desc: {
           en: "Enjoy a drink or modern pinchos on one of the prettiest terraces in Plaza de Santa Ana.",
           es: "Disfruta de una copa en la preciosa terraza de la Plaza de Santa Ana.",
+          fr: "Savourez un verre ou des pinchos modernes sur la superbe Plaza de Santa Ana.",
           de: "Genieße einen Drink oder moderne Tapas auf der schönen Plaza de Santa Ana.",
+          ru: "Насладитесь коктейлем или современными пинчос на красивой террасе Plaza de Santa Ana.",
           zh: "在美丽的圣安娜广场露天座小酌一杯，品尝现代风味小吃。"
         }
       },
@@ -1006,7 +1229,9 @@
         desc: {
           en: "Original, theatrical award-winning cocktails in a vibrant, one-of-a-kind space.",
           es: "Cócteles súper originales y premiados internacionalmente en un espacio único.",
+          fr: "Cocktails originaux et théâtraux primés dans le monde entier, cadre unique.",
           de: "Weltberühmte Cocktailbar mit außergewöhnlichen Kreationen in einzigartigem Design.",
+          ru: "Оригинальные авторские коктейли из списка World's 50 Best в уникальном интерьере.",
           zh: "享誉全球的创意鸡尾酒吧，在充满设计感的空间里呈现艺术品般的特调。"
         }
       },
@@ -1020,7 +1245,9 @@
         desc: {
           en: "Whether for a quiet dinner, a romantic evening, or a night of dancing and live shows—this is your place.",
           es: "Ideal para una cena especial o romántica, o una noche de música, espectáculo y baile.",
+          fr: "Dîner élégant, soirée romantique ou nuit de danse et spectacles — c'est l'adresse incontournable.",
           de: "Ob stilvolles Dinner, romantischer Abend oder Tanzen & Musik – hier bist du richtig.",
+          ru: "Идеально как для романтического ужина, так и для ночи танцев и живых шоу.",
           zh: "无论是浪漫晚餐、好友聚会还是现场表演与热舞，这里都是马德里潮流首选。"
         }
       },
@@ -1033,12 +1260,33 @@
         desc: {
           en: "Madrid's trendiest neo-tavern for aperitivo—ice-cold vermouth, gildas, and gourmet pickles.",
           es: "La taberna de moda para el aperitivo: vermut frío, gildas y conservas gourmet (3 locales).",
+          fr: "La néo-taverne tendance de Madrid : vermouth glacé, gildas et conserves gastronomiques.",
           de: "Madrids angesagteste Aperitivo-Bar für Wermut, Gildas und feine Tapas (3 Standorte).",
+          ru: "Самая модная нео-таверна Мадрида для аперитива: ледяной вермут и закуски гильдас.",
           zh: "马德里超火的新派餐前酒馆，招牌冰镇苦艾酒与精致腌渍小吃（全市3家分店）。"
         }
       },
 
-      // --- TAB 2: NIGHTLIFE — CLUBS & LIVE MUSIC ---
+      // --- NIGHTLIFE: CLUBS & LIVE MUSIC (INCLUDING 7-FLOOR TEATRO KAPITAL) ---
+      {
+        id: "night-kapital", tab: "night", cat: "clubs", icon: "🏢",
+        wiki: "es:Teatro_Kapital",
+        badge: "7 Floors • Iconic",
+        name: "Teatro Kapital",
+        address: "C/ de Atocha, 125, Centro, 28012 Madrid",
+        phone: "+34 914 20 29 06",
+        website: "https://teatrokapital.com/",
+        ig: "teatrokapital",
+        img: U("1566737236500-c8ac43014a67"),
+        desc: {
+          en: "Madrid's legendary 7-floor megaclub! Each level has its own vibe: Main Room House/Dance, VIP Privée, Karaoke Studio, Funky/R&B, Cocktail Kissing Room, Varied Hits, Latin/Mojito floor & 7th-floor Rooftop Terrace. Dress code: Smart-casual.",
+          es: "¡La mítica discoteca de 7 plantas de Madrid! Cada nivel tiene su estilo: Main Room House/Dance, VIP Privée, Karaoke, Funky/R&B, Cocktail Kissing Room, Hits, Latino/Mojitos y Terraza en la 7ª planta. Dress code: Smart-casual.",
+          fr: "Le légendaire mégaclub de Madrid sur 7 étages ! Main Room House/Dance, VIP Privée, Karaoké, Funky/R&B, Cocktail Kissing Room, Hits, Latino/Mojito et Rooftop au 7e étage. Tenue : Smart-casual.",
+          de: "Madrids legendärer 7-stöckiger Megaclub! Jede Etage bietet einen eigenen Stil: Main Room House/Dance, VIP Privée, Karaoke, Funky/R&B, Cocktail Kissing Room, Hits, Latin/Mojito & Dachterrasse im 7. Stock. Dresscode: Smart-casual.",
+          ru: "Легендарный 7-этажный мегаклуб Мадрида! На каждом этаже свой стиль: Main Room House/Dance, VIP Privée, Караоке, Funky/R&B, Коктейль-бар, Хиты, Латино и терраса на 7-м этаже. Дресс-код: Smart-casual.",
+          zh: "马德里传奇7层超级夜店！每层风格各异：主厅电音舞曲、VIP私密厅、KTV、Funky/R&B、鸡尾酒亲吻厅、流行热单、拉丁莫吉托层及7楼屋顶露台。着装要求：时尚休闲。"
+        }
+      },
       {
         id: "night-berlin", tab: "night", cat: "clubs", icon: "🎷",
         name: "Café Berlín",
@@ -1048,7 +1296,9 @@
         desc: {
           en: "Cocktail menu and live jazz & music concerts in a classic Art Deco café with marble floors.",
           es: "Cócteles y conciertos de jazz y música en vivo en un café art déco clásico.",
+          fr: "Cocktails et concerts de jazz en direct dans un élégant café Art Déco.",
           de: "Klassischer Art-Déco-Club mit Cocktails und hochkarätigen Jazz- und Live-Konzerten.",
+          ru: "Классический арт-деко клуб с коктейлями и живыми джазовыми концертами.",
           zh: "复古装饰艺术风格音乐俱乐部，每晚呈现爵士、灵魂乐现场演出与美酒。"
         }
       },
@@ -1061,7 +1311,9 @@
         desc: {
           en: "Popular nightclub with lasers and resident and guest DJs playing electronic and house music.",
           es: "Popular discoteca de música electrónica y house con láseres y DJs internacionales.",
+          fr: "Club électro et house prisé avec lasers et DJs internationaux.",
           de: "Beliebter Club für elektronische Musik und House mit Lasern und internationalen DJs.",
+          ru: "Популярный клуб электронной и хаус-музыки с лазерами и известными диджеями.",
           zh: "马德里顶级电子与 House 音乐夜店，拥有炫目激光与国际知名 DJ 驻场。"
         }
       },
@@ -1074,12 +1326,15 @@
         desc: {
           en: "Fun 70s, 80s, and 90s disco-pop music bar in Malasaña with retro posters covering the walls.",
           es: "Divertido bar de música disco-pop de los 70, 80 y 90 con paredes llenas de pósteres retro.",
+          fr: "Bar disco-pop rétro des années 70-80-90 à Malasaña aux murs couverts d'affiches.",
           de: "Kultige 70er-80er-90er Disco-Pop-Bar in Malasaña mit Retro-Postern an den Wänden.",
+          ru: "Веселый диско-поп бар 70–90-х в Malasaña с ретро-постерами на стенах.",
           zh: "Malasaña 充满怀旧氛围的70-90年代迪斯科流行音乐酒吧。"
         }
       },
       {
         id: "night-eslava", tab: "night", cat: "clubs", icon: "🎭",
+        wiki: "es:Teatro_Eslava",
         name: "Teatro Eslava (Joy Eslava)",
         address: "C/ del Arenal, 11, Centro, 28013 Madrid",
         ig: "teatroeslava",
@@ -1087,7 +1342,9 @@
         desc: {
           en: "Concerts, monologues, and theme nights in a classic theatre converted into an eclectic city-centre club.",
           es: "Teatro clásico convertido en discoteca ecléctica en el centro con conciertos y noches temáticas.",
+          fr: "Théâtre classique transformé en club éclectique en plein centre avec concerts et soirées.",
           de: "Historisches Theater mitten im Zentrum, heute ein legendärer Club mit Konzerten und Partys.",
+          ru: "Старинный театр в центре города, превращенный в культовый клуб с концертами.",
           zh: "由百年古典剧院改造而成的市中心多元夜店，常设演唱会与主题派对。"
         }
       },
@@ -1100,98 +1357,122 @@
         desc: {
           en: "Set in the 80s, Medias Puri combines live shows, music, and a unique secret-club atmosphere.",
           es: "Ambientado en los 80, Medias Puri combina espectáculo en vivo, música y una atmósfera única.",
+          fr: "Club secret années 80 mêlant spectacles en direct, musique et ambiance survoltée.",
           de: "Geheimer 80er-Jahre-Club mit spektakulären Shows, Musik und einzigartiger Atmosphäre.",
+          ru: "Секретный клуб в стиле 80-х с живыми шоу, танцами и неповторимой атмосферой.",
           zh: "80年代主题秘密俱乐部，融合现场秀、音乐与独特派对氛围。"
         }
       },
 
-      // --- TAB 3: SIGHTS — LANDMARKS ---
+      // --- LANDMARKS (ALL WIKIPEDIA AUTHENTIC PHOTOS) ---
       {
         id: "sight-plaza-mayor", tab: "sights", cat: "landmark", icon: "🏛️",
+        wiki: "en:Plaza_Mayor,_Madrid",
         name: "Plaza Mayor",
         address: "Plaza Mayor, Centro, Madrid",
         img: U("1543783207-ec64e4d95325"),
         desc: {
           en: "Madrid's vibrant historic central square, framed by terracotta arches and lively terraces.",
           es: "La vibrante plaza central histórica de Madrid, rodeada de soportales y terrazas.",
+          fr: "La vibrante place historique de Madrid, encadrée d'arcades en terre cuite et de terrasses.",
           de: "Madrids lebendiger historischer Hauptplatz mit Terrakotta-Arkaden und Cafés.",
+          ru: "Главная историческая площадь Мадрида с терракотовыми аркадами и оживленными террасами.",
           zh: "马德里充满活力的历史中心广场，四周环绕着拱廊与露天咖啡座。"
         }
       },
       {
         id: "sight-retiro", tab: "sights", cat: "landmark", icon: "🌿",
-        name: "Parque del Retiro & Palacio de Cristal",
+        wiki: "en:Palacio_de_Cristal_del_Retiro",
+        name: "Parque del Retiro & Crystal Palace",
         address: "Plaza de la Independencia, Madrid",
         img: U("1560969184-10fe8719e047"),
         desc: {
           en: "Wonderful royal park with rowing boats, rose gardens, and the breathtaking Crystal Palace.",
           es: "Maravilloso parque histórico. No te pierdas el estanque ni el impresionante Palacio de Cristal.",
+          fr: "Magnifique parc royal avec barques, roseraies et l'époustouflant Palais de Cristal.",
           de: "Wunderschöner königlicher Park. Verpasse nicht den berühmten Kristallpalast.",
+          ru: "Великолепный королевский парк с лодками и знаменитым Хрустальным дворцом.",
           zh: "绝美的皇家公园，千万不要错过水晶宫和划船湖。"
         }
       },
       {
         id: "sight-sol", tab: "sights", cat: "landmark", icon: "☀️",
+        wiki: "en:Puerta_del_Sol",
         name: "Puerta del Sol",
         address: "Puerta del Sol, Centro, Madrid",
         img: U("1539037116277-4db20889f2d4"),
         desc: {
           en: "Considered the heart of Madrid and Spain's Kilometre Zero—the busiest square in the city.",
           es: "Considerado el corazón de Madrid y el Kilómetro Cero; el lugar más animado de la ciudad.",
+          fr: "Considérée comme le cœur de Madrid et le Kilomètre Zéro d'Espagne.",
           de: "Das Herz Madrids und Spaniens Kilometer Null – der belebteste Platz der Stadt.",
+          ru: "Сердце Мадрида и нулевой километр Испании — самая оживленная площадь города.",
           zh: "被誉为马德里的心脏与西班牙公路零公里起点，全城最热闹的广场。"
         }
       },
       {
         id: "sight-palacio-real", tab: "sights", cat: "landmark", icon: "👑",
+        wiki: "en:Royal_Palace_of_Madrid",
         name: "Palacio Real",
         address: "C/ de Bailén, s/n, Centro, Madrid",
         img: U("1558370781-d6196949e317"),
         desc: {
           en: "Opulent baroque palace, the official residence of the Spanish Royal Family, with grand courtyards.",
           es: "Opulento palacio barroco, residencia oficial de la Familia Real, con majestuosos jardines.",
+          fr: "Opulent palais baroque, résidence officielle de la famille royale d'Espagne.",
           de: "Prächtiger Barockpalast und offizielle Residenz der spanischen Königsfamilie.",
+          ru: "Роскошный барочный дворец — официальная резиденция испанской королевской семьи.",
           zh: "金碧辉煌的巴洛克式皇宫，西班牙王室的官方宫殿。"
         }
       },
       {
         id: "sight-debod", tab: "sights", cat: "landmark", icon: "🌅",
+        wiki: "en:Temple_of_Debod",
         name: "Templo de Debod",
         address: "C/ de Ferraz, 1, 28008 Madrid",
         img: U("1578916171728-46686eac8d58"),
         desc: {
           en: "Authentic ancient Egyptian temple brought to Madrid in 1968—unbeatable for sunset views.",
           es: "Auténtico templo egipcio traído a Madrid en 1968, rodeado de un precioso parque al atardecer.",
+          fr: "Authentique temple égyptien apporté à Madrid en 1968 — magique au coucher du soleil.",
           de: "Echter ägyptischer Tempel, 1968 nach Madrid gebracht – perfekt für den Sonnenuntergang.",
+          ru: "Подлинный древнеегипетский храм в парке Мадрида — лучшее место для заката.",
           zh: "1968年移建至马德里的正宗古埃及神庙，绝佳的日落观赏地。"
         }
       },
       {
         id: "sight-santa-ana", tab: "sights", cat: "landmark", icon: "🎭",
+        wiki: "es:Plaza_de_Santa_Ana_(Madrid)",
         name: "Plaza de Santa Ana",
         address: "Plaza de Santa Ana, Barrio de las Letras",
         img: U("1513635269975-59663e0ac1ad"),
         desc: {
           en: "The lively heart of the Literary Quarter, filled with classic cafes and bars once animated by poets.",
           es: "El corazón del Barrio de las Letras, lleno de cafés y bares frecuentados por poetas.",
+          fr: "Le cœur du Quartier des Lettres, rempli de cafés et bars autrefois fréquentés par les poètes.",
           de: "Das Herz des Literaturviertels voller Cafés und Bars, einst Treffpunkt Madrider Dichter.",
+          ru: "Сердце Литературного квартала с кафе и барами, где когда-то собирались поэты.",
           zh: "文学区的活力中心，遍布咖啡馆与酒吧，曾是马德里诗人们的聚集地。"
         }
       },
       {
         id: "sight-las-ventas", tab: "sights", cat: "landmark", icon: "🏟️",
+        wiki: "en:Las_Ventas",
         name: "Plaza de Toros de Las Ventas",
         address: "C/ de Alcalá, 237, Salamanca, Madrid",
         img: U("1558642452-9d2a7deb7f62"),
         desc: {
           en: "Madrid's most prestigious Neo-Mudéjar bullring, famous for its striking brick architecture.",
           es: "La plaza de toros más prestigiosa de Madrid, famosa por su arquitectura neomudéjar.",
+          fr: "Les arènes les plus prestigieuses de Madrid, célèbres pour leur architecture néo-mudéjare.",
           de: "Madrids bedeutendste Stierkampfarena mit beeindruckender Neo-Mudéjar-Architektur.",
+          ru: "Самая знаменитая арена для корриды в Мадриде в стиле неомудехар.",
           zh: "马德里最负盛名的斗牛场，以精美的砖红新穆德哈尔建筑闻名。"
         }
       },
       {
         id: "sight-bernabeu", tab: "sights", cat: "landmark", icon: "⚽",
+        wiki: "en:Santiago_Bernabéu_Stadium",
         name: "Estadio Santiago Bernabéu",
         address: "Av. de Concha Espina, 1, Chamartín, Madrid",
         website: "https://www.realmadrid.com/en-US/tickets",
@@ -1199,26 +1480,32 @@
         desc: {
           en: "Newly renovated home of Real Madrid. Tour the trophy room, pitch views, and interactive museum.",
           es: "Recién renovado estadio del Real Madrid. Visita su museo y sala de trofeos.",
+          fr: "Stade rénové du Real Madrid : visitez la salle des trophées et le musée interactif.",
           de: "Das frisch renovierte Stadion von Real Madrid mit Trophäensaal und Stadiontour.",
+          ru: "Обновленный стадион Реал Мадрид с музеем, залом трофеев и панорамным туром.",
           zh: "全新翻修的皇家马德里主场，可参观奖杯室与互动博物馆。"
         }
       },
       {
         id: "sight-gran-via", tab: "sights", cat: "landmark", icon: "✨",
+        wiki: "en:Gran_Vía,_Madrid",
         name: "Gran Vía",
         address: "Gran Vía, Centro, Madrid",
         img: U("1539037116277-4db20889f2d4"),
         desc: {
           en: "Magnificent early 20th-century boulevard stretching from Plaza de España to Plaza de Cibeles.",
           es: "Magnífica avenida llena de arquitectura emblemática desde Plaza de España hasta Cibeles.",
+          fr: "Magnifique avenue à l'architecture grandiose de la Plaza de España à Cibeles.",
           de: "Prachtvolle Architektur- und Einkaufsmeile von der Plaza de España bis zur Plaza de Cibeles.",
+          ru: "Величественный проспект начала XX века от площади Испании до площади Сибелес.",
           zh: "从西班牙广场延伸至西贝莱斯广场的宏伟大道，汇聚百年建筑与剧院。"
         }
       },
 
-      // --- TAB 3: SIGHTS — SPACE FOR CULTURE ---
+      // --- SPACE FOR CULTURE (ALL WIKIPEDIA AUTHENTIC PHOTOS) ---
       {
         id: "cul-prado", tab: "sights", cat: "culture", icon: "🖼️",
+        wiki: "en:Museo_del_Prado",
         name: "Museo del Prado",
         address: "C/ de Ruiz de Alarcón, 23, Madrid",
         website: "https://www.museodelprado.es/en",
@@ -1226,12 +1513,15 @@
         desc: {
           en: "Impressive collection housing the greats Goya, Velázquez, El Greco, and Bosch.",
           es: "Impresionante pinacoteca que alberga obras maestras de Goya, Velázquez y El Greco.",
+          fr: "Collection prestigieuse abritant les chefs-d'œuvre de Goya, Velázquez et Bosch.",
           de: "Eines der bedeutendsten Kunstmuseen der Welt mit Meisterwerken von Goya und Velázquez.",
+          ru: "Величайший художественный музей с шедеврами Гойи, Веласкеса и Босха.",
           zh: "世界顶级美术馆之一，珍藏戈雅、委拉斯开兹等艺术大师的传世杰作。"
         }
       },
       {
         id: "cul-reina", tab: "sights", cat: "culture", icon: "🎨",
+        wiki: "en:Museo_Nacional_Centro_de_Arte_Reina_Sofía",
         name: "Museo Reina Sofía",
         address: "C/ de Santa Isabel, 52, Madrid",
         website: "https://www.museoreinasofia.es/en",
@@ -1239,12 +1529,15 @@
         desc: {
           en: "Home of Picasso's monumental Guernica, plus modern masterpieces by Dalí and Miró.",
           es: "El hogar del Guernica de Picasso, junto a grandes obras de Dalí, Miró y arte contemporáneo.",
+          fr: "Abrite le monumental Guernica de Picasso ainsi que des œuvres de Dalí et Miró.",
           de: "Madrids Museum für moderne Kunst – Heimat von Picassos berühmtem Gemälde Guernica.",
+          ru: "Музей современного искусства, где хранится знаменитая «Герника» Пикассо.",
           zh: "西班牙现代艺术殿堂，镇馆之宝为毕加索名作《格尔尼卡》。"
         }
       },
       {
         id: "cul-thyssen", tab: "sights", cat: "culture", icon: "🏛️",
+        wiki: "en:Thyssen-Bornemisza_Museum",
         name: "Museo Thyssen-Bornemisza",
         address: "Paseo del Prado, 8, Madrid",
         website: "https://www.museothyssen.org/en",
@@ -1252,25 +1545,31 @@
         desc: {
           en: "Amazing collection of European paintings from the Middle Ages to the end of the 20th century.",
           es: "Asombrosa colección de pintura europea desde la Edad Media hasta finales del siglo XX.",
+          fr: "Incroyable collection de peintures européennes du Moyen Âge à la fin du XXe siècle.",
           de: "Beeindruckende Sammlung europäischer Malerei vom Mittelalter bis ins späte 20. Jahrhundert.",
+          ru: "Потрясающая коллекция европейской живописи от Средневековья до конца XX века.",
           zh: "跨越中世纪至20世纪末的欧洲绘画珍藏，补齐马德里艺术金三角。"
         }
       },
       {
         id: "cul-telefonica", tab: "sights", cat: "culture", icon: "📱",
+        wiki: "en:Edificio_Telefónica",
         name: "Espacio Fundación Telefónica",
         address: "C/ de Fuencarral, 3, Gran Vía, Madrid",
         website: "https://espacio.fundaciontelefonica.com/",
         img: U("1513364776144-60967b0f800f"),
         desc: {
-          en: "Interesting free exhibitions on art, photography, and digital culture in the middle of Gran Vía.",
-          es: "Interesantes exposiciones gratuitas de arte, fotografía y tecnología en plena Gran Vía.",
-          de: "Spannende, kostenlose Kunst- und Technologie-Ausstellungen mitten auf der Gran Vía.",
-          zh: "位于 Gran Vía 中心的免费艺术与科技展览空间，策展精彩。"
+          en: "Interesting free exhibitions on art, photography, and digital culture right down the street on Fuencarral 3.",
+          es: "Interesantes exposiciones gratuitas de arte, fotografía y tecnología en Fuencarral 3.",
+          fr: "Expositions gratuites d'art, photo et culture numérique juste en bas de la rue (Fuencarral 3).",
+          de: "Spannende, kostenlose Kunst- und Technologie-Ausstellungen direkt die Straße runter (Fuencarral 3).",
+          ru: "Бесплатные выставки искусства, фотографии и технологий прямо на вашей улице (Fuencarral 3).",
+          zh: "就在公寓同街（Fuencarral 3号）的免费艺术与科技展览空间，策展精彩。"
         }
       },
       {
         id: "cul-caixa", tab: "sights", cat: "culture", icon: "🌿",
+        wiki: "en:CaixaForum_Madrid",
         name: "CaixaForum Madrid",
         address: "Paseo del Prado, 36, Madrid",
         website: "https://caixaforum.org/es/madrid",
@@ -1278,12 +1577,15 @@
         desc: {
           en: "Magnificent cultural center with its iconic vertical garden wall and diverse exhibitions.",
           es: "Magnífico centro cultural famoso por su jardín vertical y exposiciones muy variadas.",
+          fr: "Superbe centre culturel célèbre pour son mur végétal iconique et ses expositions.",
           de: "Architektonisches Highlight mit vertikalem Garten und erstklassigen Wechselausstellungen.",
+          ru: "Великолепный культурный центр со знаменитым вертикальным садом и выставками.",
           zh: "以巨型垂直植物墙闻名的建筑地标，常设高品质多元文化展览。"
         }
       },
       {
         id: "cul-matadero", tab: "sights", cat: "culture", icon: "🎬",
+        wiki: "en:Matadero_Madrid",
         name: "Matadero Madrid",
         address: "Plaza de Legazpi, 8, Madrid",
         website: "https://www.mataderomadrid.org/en",
@@ -1291,24 +1593,30 @@
         desc: {
           en: "Former slaughterhouse turned into an amazing cultural hub with cinema, design, and weekend markets.",
           es: "Antiguo matadero convertido en un increíble centro cultural con cine, diseño y mercados.",
+          fr: "Anciens abattoirs transformés en centre culturel vibrant : cinéma, design et marchés.",
           de: "Ehemaliger Schlachthof, heute ein riesiges Kulturzentrum für Design, Kino und Events.",
+          ru: "Бывшая скотобойня, ставшая огромным арт-пространством с кино, дизайном и маркетами.",
           zh: "由旧屠宰场改造而成的先锋艺术园区，汇聚展览、独立电影与周末市集。"
         }
       },
       {
         id: "cul-tabacalera", tab: "sights", cat: "culture", icon: "🎨",
+        wiki: "es:Tabacalera_(Madrid)",
         name: "La Tabacalera",
         address: "C/ de Embajadores, 53, Lavapiés, Madrid",
         img: U("1561214115-f2f134cc4912"),
         desc: {
           en: "Former tobacco factory known for its underground art, street murals, and contemporary culture.",
           es: "Antigua fábrica de tabacos convertida en centro cultural de espíritu urbano y alternativo.",
+          fr: "Ancienne manufacture de tabac devenue centre d'art urbain et de culture underground.",
           de: "Ehemalige Tabakfabrik mit coolem Underground-Flair und zeitgenössischer Kunst.",
+          ru: "Бывшая табачная фабрика с андеграундной атмосферой и современным искусством.",
           zh: "由旧烟草厂改建的地下艺术与街头文化空间，充满创意气息。"
         }
       },
       {
         id: "cul-condeduque", tab: "sights", cat: "culture", icon: "🏛️",
+        wiki: "en:Conde_Duque_Barracks",
         name: "Conde Duque",
         address: "C/ del Conde Duque, 11, Centro, Madrid",
         website: "https://www.condeduquemadrid.es/en",
@@ -1316,12 +1624,15 @@
         desc: {
           en: "Cultural center of the Madrid City Council located in a monumental 18th-century barracks.",
           es: "Centro cultural municipal en un histórico cuartel con teatro, música y cine de verano.",
+          fr: "Centre culturel municipal dans une caserne monumentale du XVIIIe siècle.",
           de: "Kulturzentrum der Stadt Madrid in einer historischen Kaserne mit Musik und Ausstellungen.",
+          ru: "Муниципальный культурный центр в исторических казармах XVIII века.",
           zh: "位于历史中心的大型文化中心，常举办音乐会、戏剧与露天电影。"
         }
       },
       {
         id: "cul-casaencendida", tab: "sights", cat: "culture", icon: "✨",
+        wiki: "es:La_Casa_Encendida",
         name: "La Casa Encendida",
         address: "Ronda de Valencia, 2, Madrid",
         website: "https://www.lacasaencendida.es/en",
@@ -1329,12 +1640,15 @@
         desc: {
           en: "Open space where avant-garde artistic expressions, workshops, and rooftop sunset sessions coexist.",
           es: "Espacio abierto donde conviven las expresiones artísticas más vanguardistas y una genial terraza.",
+          fr: "Espace ouvert d'art d'avant-garde, ateliers et terrasse panoramique au coucher du soleil.",
           de: "Offener Raum für Avantgarde-Kunst, Workshops und eine tolle Dachterrasse.",
+          ru: "Открытое пространство авангардного искусства, воркшопов и закатов на крыше.",
           zh: "先锋艺术与当代文化聚集地，拥有极具特色的屋顶露台。"
         }
       },
       {
         id: "cul-centrocentro", tab: "sights", cat: "culture", icon: "🏰",
+        wiki: "en:Cybele_Palace",
         name: "CentroCentro (Palacio de Cibeles)",
         address: "Plaza de Cibeles, 1, Madrid",
         website: "https://www.centrocentro.org/en",
@@ -1342,14 +1656,17 @@
         desc: {
           en: "Public cultural & leisure center inside Cibeles Palace with a glass atrium and panoramic mirador.",
           es: "Centro cultural en el icónico Palacio de Cibeles con galería de cristal y mirador.",
+          fr: "Centre culturel dans le palais de Cibeles avec verrière spectaculaire et mirador.",
           de: "Kulturzentrum im berühmten Cibeles-Palast mit Glasdach und tollem Aussichtspunkt.",
+          ru: "Культурный центр во дворце Сибелес со стеклянным атриумом и смотровой площадкой.",
           zh: "坐落于标志性西贝莱斯宫内的公共文化中心，拥有绝美玻璃穹顶与观景台。"
         }
       },
 
-      // --- TAB 3: SIGHTS — SHOPPING NEIGHBORHOODS ---
+      // --- SHOPPING NEIGHBORHOODS ---
       {
         id: "shop-fuencarral", tab: "sights", cat: "shopping", icon: "🛍️",
+        wiki: "en:Gran_Vía,_Madrid",
         badge: "Right Outside Your Door",
         name: "Gran Vía & Calle Fuencarral",
         address: "Calle de Fuencarral, Centro, Madrid",
@@ -1357,12 +1674,15 @@
         desc: {
           en: "Right outside the apartment! Major brands (Zara, Primark, Mango) and pedestrian shopping.",
           es: "¡Justo al salir del apartamento! Grandes marcas (Zara, Primark, etc.) y tiendas insignia.",
+          fr: "Juste au pied de l'appartement ! Grandes enseignes (Zara, Primark, Mango) et rue piétonne.",
           de: "Direkt vor der Haustür! Große Marken wie Zara, Primark und Flagship-Stores.",
+          ru: "Прямо у выхода из квартиры! Крупные бренды (Zara, Primark) и пешеходный шопинг.",
           zh: "就在公寓楼下！步行购物天堂，汇聚 Zara、Primark 等各大品牌旗舰店。"
         }
       },
       {
         id: "shop-chueca", tab: "sights", cat: "shopping", icon: "🌈",
+        wiki: "en:Chueca",
         badge: "Boutiques & Design",
         name: "Chueca",
         address: "C/ de Barquillo & C/ de Pelayo, Madrid",
@@ -1370,12 +1690,15 @@
         desc: {
           en: "Gay-friendly neighborhood full of stylish independent shops. Visit Calle Barquillo and Calle Pelayo.",
           es: "Barrio vibrante y gay-friendly lleno de tiendas con estilo. Visita Calle Barquillo y Pelayo.",
+          fr: "Quartier vibrant et gay-friendly plein de boutiques indépendantes (Calle Barquillo & Pelayo).",
           de: "Lebhaftes, LGBTQ+-freundliches Viertel voller cooler Boutiquen. Tipp: Calle Barquillo & Pelayo.",
+          ru: "Яркий район со стильными независимыми бутиками на улицах Barquillo и Pelayo.",
           zh: "充满活力的多元友好街区，遍布设计师精品店，推荐逛 Barquillo 街和 Pelayo 街。"
         }
       },
       {
         id: "shop-malasana", tab: "sights", cat: "shopping", icon: "🧥",
+        wiki: "en:Malasaña",
         badge: "Vintage & Hipster",
         name: "Malasaña",
         address: "Calle de Velarde, Malasaña, Madrid",
@@ -1383,12 +1706,15 @@
         desc: {
           en: "Surrounded by vintage hipster shops—Rughara and The Modern are a great start. Don't miss Calle Velarde.",
           es: "Rodeado de tiendas vintage: empieza por Rughara, The Modern y la Calle Velarde.",
+          fr: "Quartier vintage et hipster : commencez par Rughara, The Modern et la Calle Velarde.",
           de: "Voller Vintage- und Hipster-Läden – starte bei Rughara, The Modern und der Calle Velarde.",
+          ru: "Район винтажных и хипстерских магазинов — начните с Rughara, The Modern и Calle Velarde.",
           zh: "复古与潮牌天堂，推荐从 Rughara、The Modern 开始，别忘了逛 Velarde 街。"
         }
       },
       {
         id: "shop-salamanca", tab: "sights", cat: "shopping", icon: "💎",
+        wiki: "en:Salamanca_(Madrid)",
         badge: "Luxury Fashion",
         name: "Salamanca (Golden Mile)",
         address: "Calle de Serrano, Salamanca, Madrid",
@@ -1396,127 +1722,353 @@
         desc: {
           en: "Looking for luxury shopping? Stroll Calle Serrano for international designer houses.",
           es: "¿Buscas compras de lujo? Este es el barrio perfecto con las grandes firmas internacionales.",
+          fr: "Envie de shopping de luxe ? Flânez sur la Calle Serrano et ses grandes maisons.",
           de: "Lust auf Luxus-Shopping? In Salamanca findest du alle großen internationalen Designer.",
+          ru: "Ищете люксовый шопинг? Прогуляйтесь по улице Serrano с мировыми брендами.",
           zh: "马德里奢华购物黄金地段，云集全球顶级奢侈品牌旗舰店。"
-        }
-      },
-
-      // --- TAB 4: WELLNESS ---
-      {
-        id: "well-barcelo", tab: "exp", cat: "wellness", icon: "🏊",
-        badge: "3 min from Fuencarral",
-        name: "Centro Deportivo Municipal Barceló",
-        address: "C/ de Barceló, 6, Centro, Madrid",
-        img: U("1576013551627-0cc20b96c2a7"),
-        desc: {
-          en: "Modern municipal indoor lap pool & fitness center just a 3-minute walk from Calle Fuencarral.",
-          es: "Piscina cubierta municipal moderna y gimnasio a solo 3 minutos andando de Fuencarral.",
-          de: "Modernes städtisches Hallenbad & Fitnesscenter nur 3 Gehminuten von Fuencarral.",
-          zh: "现代化室内恒温泳池与健身中心，距 Calle Fuencarral 仅步行 3 分钟。"
-        }
-      },
-      {
-        id: "well-hammam", tab: "exp", cat: "wellness", icon: "🧖",
-        badge: "Thermal Baths & Sauna",
-        name: "Hammam Al Ándalus Madrid",
-        address: "C/ de Atocha, 14, Centro, Madrid",
-        website: "https://madrid.hammamalandalus.com/en/",
-        img: U("1540555700478-4be289fbecef"),
-        desc: {
-          en: "Candlelit Arab thermal baths, steam rooms, and aromatic massages near Puerta del Sol.",
-          es: "Baños árabes termales, sala de vapor y masajes relajantes a la luz de las velas.",
-          de: "Stimmungsvolle arabische Thermalbäder, Dampfbad und Massagen nahe Puerta del Sol.",
-          zh: "位于太阳门附近的阿拉伯传统温泉浴场，提供冷热泡池、蒸汽房与芳香按摩。"
         }
       }
     ];
 
+    // =========================================================================
+    // 4. APARTMENT BOUTIQUE / MERCH CATALOG (DELIVERED BY THE KEY HOST)
+    // =========================================================================
+    const MERCH_ITEMS = [
+      {
+        id: "m-rioja", cat: "wine", price: 28, icon: "🍷",
+        img: U("1510812431401-41d2bd2722f3"),
+        name: {
+          en: "Rioja Reserva DOCa (750ml)", es: "Rioja Reserva DOCa (750ml)", fr: "Rioja Reserva DOCa (750ml)",
+          de: "Rioja Reserva DOCa (750ml)", ru: "Риоха Резерва DOCa (750 мл)", zh: "里奥哈陈酿红葡萄酒 DOCa (750ml)"
+        },
+        desc: {
+          en: "Velvety barrel-aged Spanish Tempranillo with notes of ripe cherry, vanilla, and cedar.",
+          es: "Tempranillo español envejecido en barrica con notas de cereza madura, vainilla y cedro.",
+          fr: "Tempranillo espagnol élevé en fût aux notes de cerise mûre, vanille et cèdre.",
+          de: "Samtiger, im Fass gereifter Tempranillo mit Noten von Kirsche, Vanille und Zeder.",
+          ru: "Бархатистый испанский Темпранильо с нотами спелой вишни, ванили и кедра.",
+          zh: "橡木桶陈酿西班牙丹魄红酒，带有成熟樱桃、香草与雪松香气。"
+        }
+      },
+      {
+        id: "m-ribera", cat: "wine", price: 32, icon: "🍷",
+        img: U("1506377247377-2a5b3b417ebb"),
+        name: {
+          en: "Ribera del Duero Crianza (750ml)", es: "Ribera del Duero Crianza (750ml)", fr: "Ribera del Duero Crianza (750ml)",
+          de: "Ribera del Duero Crianza (750ml)", ru: "Рибера-дель-Дуэро Крианса (750 мл)", zh: "杜埃罗河岸佳酿红酒 (750ml)"
+        },
+        desc: {
+          en: "Rich, bold red from Castile with dark blackberry fruit, toasted oak, and a long finish.",
+          es: "Tinto intenso de Castilla con frutos negros, roble tostado y final largo y elegante.",
+          fr: "Rouge puissant de Castille aux arômes de mûre, chêne grillé et belle longueur.",
+          de: "Kräftiger Rotwein aus Kastilien mit dunklen Beeren, gerösteter Eiche und langem Abgang.",
+          ru: "Насыщенное красное вино из Кастилии с нотами ежевики и благородного дуба.",
+          zh: "卡斯蒂利亚产区浓郁红酒，富含黑莓果香与烘烤橡木风味。"
+        }
+      },
+      {
+        id: "m-vermouth", cat: "wine", price: 22, icon: "🥃",
+        img: U("1514362545857-3bc16c4c7d1b"),
+        name: {
+          en: "Artisanal Madrid Vermouth (750ml)", es: "Vermut Artesanal de Madrid (750ml)", fr: "Vermouth Artisanal de Madrid (750ml)",
+          de: "Handwerklicher Madrider Wermut (750ml)", ru: "Крафтовый мадридский вермут (750 мл)", zh: "马德里手工草本苦艾酒 (750ml)"
+        },
+        desc: {
+          en: "Small-batch botanical Madrid vermut—serve chilled over ice with an orange slice and olive.",
+          es: "Vermut madrileño artesanal con botánicos; sírvelo frío con hielo, naranja y aceituna.",
+          fr: "Vermouth madrilène artisanal aux herbes — à servir frais avec glace, orange et olive.",
+          de: "Madrider Kräuter-Wermut in Kleinserie – eisgekühlt mit Orangenscheibe und Olive genießen.",
+          ru: "Мадридский вермут ручной работы на травах — подавать со льдом и долькой апельсина.",
+          zh: "马德里小批量草本苦艾酒，加冰块、橙片与橄榄饮用地道无比。"
+        }
+      },
+      {
+        id: "m-manchego", cat: "gourmet", price: 24, icon: "🧀",
+        img: U("1486297678162-eb2a19b0a32d"),
+        name: {
+          en: "Aged Manchego DOP & Quince Paste Set", es: "Queso Manchego Curado DOP y Membrillo", fr: "Manchego Affiné AOP & Pâte de Coing",
+          de: "Gereifter Manchego DOP & Quittenpaste", ru: "Выдержанный сыр Манчего DOP с айвой", zh: "熟成曼彻格奶酪 DOP 配木瓜果糕"
+        },
+        desc: {
+          en: "12-month cured sheep's milk Manchego paired with artisanal dulce de membrillo.",
+          es: "Queso manchego de oveja curado 12 meses acompañado de dulce de membrillo artesanal.",
+          fr: "Manchego au lait de brebis affiné 12 mois accompagné de pâte de coing artisanale.",
+          de: "12 Monate gereifter Schafskäse Manchego serviert mit feiner Quittenpaste.",
+          ru: "Овечий сыр Манчего 12-месячной выдержки с традиционным мармеладом из айвы.",
+          zh: "12个月熟成绵羊奶曼彻格奶酪，搭配西班牙传统手工木瓜果糕。"
+        }
+      },
+      {
+        id: "m-jamon", cat: "gourmet", price: 38, icon: "🍖",
+        img: U("1544025162-d76694265947"),
+        name: {
+          en: "Jamón Ibérico de Bellota Pack (100g)", es: "Jamón Ibérico de Bellota (100g)", fr: "Jamón Ibérico de Bellota (100g)",
+          de: "Jamón Ibérico de Bellota (100g)", ru: "Хамон Иберико де Беллота (100 г)", zh: "伊比利亚橡果火腿切片礼盒 (100g)"
+        },
+        desc: {
+          en: "Hand-carved, vacuum-sealed acorn-fed Iberian ham—ready to plate or pack for home.",
+          es: "Cortado a cuchillo y envasado al vacío; listo para disfrutar en casa o llevar de viaje.",
+          fr: "Tranché au couteau et mis sous vide — prêt à déguster ou à emporter dans vos bagages.",
+          de: "Handgeschnittener, vakuumverpackter Eichel-Schinken – bereit zum Genießen oder Mitnehmen.",
+          ru: "Нарезанный вручную иберийский хамон желудевого откорма в вакуумной упаковке.",
+          zh: "手工现切真空包装橡果级伊比利亚火腿，开袋即享或方便携带回国。"
+        }
+      },
+      {
+        id: "m-tapasbox", cat: "gourmet", price: 58, icon: "🎁",
+        img: U("1504674900247-0877df9cc836"),
+        name: {
+          en: "Madrid Welcome Tapas Box", es: "Caja de Bienvenida Tapas de Madrid", fr: "Coffret Bienvenue Tapas de Madrid",
+          de: "Madrid Willkommens-Tapas-Box", ru: "Приветственный набор тапас Мадрида", zh: "马德里欢迎 Tapas 精选礼盒"
+        },
+        desc: {
+          en: "Rioja wine + aged Manchego + Gordal olives + extra-virgin olive oil waiting in your apartment.",
+          es: "Vino Rioja + queso Manchego + aceitunas Gordal + aceite de oliva virgen extra en tu piso.",
+          fr: "Vin Rioja + Manchego affiné + olives Gordal + huile d'olive vierge extra dans l'appartement.",
+          de: "Rioja-Wein + Manchego + Gordal-Oliven + natives Olivenöl direkt im Apartment.",
+          ru: "Вино Риоха + сыр Манчего + оливки Гордаль + оливковое масло первого отжима.",
+          zh: "内含里奥哈红酒 + 熟成奶酪 + 大橄榄 + 特级初榨橄榄油，入住即享。"
+        }
+      },
+      {
+        id: "m-mug", cat: "merch", price: 14, icon: "☕",
+        img: U("1514228742587-6b1558fcca3d"),
+        name: {
+          en: "\"I ♥ Madrid\" Ceramic Coffee Mug", es: "Taza de Cerámica \"I ♥ Madrid\"", fr: "Mug en Céramique \"I ♥ Madrid\"",
+          de: "\"I ♥ Madrid\" Keramik-Kaffeetasse", ru: "Керамическая кружка «I ♥ Madrid»", zh: "“I ♥ Madrid” 陶瓷咖啡马克杯"
+        },
+        desc: {
+          en: "Heavyweight glossy ceramic mug with crisp Madrid skyline & heart illustration.",
+          es: "Taza de cerámica de alta calidad con diseño elegante de Madrid.",
+          fr: "Mug en céramique épaisse avec illustration élégante de Madrid.",
+          de: "Hochwertige Keramiktasse mit stilvollem Madrid-Motiv.",
+          ru: "Качественная керамическая кружка со стильным принтом Мадрида.",
+          zh: "厚实釉面陶瓷马克杯，印有精致马德里天际线与爱心图案。"
+        }
+      },
+      {
+        id: "m-tee", cat: "merch", price: 26, icon: "👕", hasSize: true,
+        img: U("1521572163474-6864f9cf17ab"),
+        name: {
+          en: "\"I ♥ Madrid\" Organic Cotton Tee", es: "Camiseta Algodón Orgánico \"I ♥ Madrid\"", fr: "T-Shirt Coton Bio \"I ♥ Madrid\"",
+          de: "\"I ♥ Madrid\" Bio-Baumwoll-T-Shirt", ru: "Футболка из органического хлопка «I ♥ Madrid»", zh: "“I ♥ Madrid” 有机纯棉 T 恤"
+        },
+        desc: {
+          en: "Ultra-soft 100% organic cotton unisex tee in warm cream. Select S, M, L, or XL.",
+          es: "Camiseta unisex 100% algodón orgánico súper suave. Elige talla S, M, L o XL.",
+          fr: "T-shirt unisexe 100% coton bio ultra-doux. Choisissez S, M, L ou XL.",
+          de: "Superweiches Unisex-T-Shirt aus 100% Bio-Baumwolle. Größen S, M, L oder XL.",
+          ru: "Мягкая футболка унисекс из 100% органического хлопка (S, M, L, XL).",
+          zh: "超柔软100%有机纯棉中性款 T 恤，可选 S / M / L / XL 尺码。"
+        }
+      },
+      {
+        id: "m-keyfob", cat: "merch", price: 12, icon: "🔑",
+        img: U("1584917865442-de89df76afd3"),
+        name: {
+          en: "Bear & Strawberry Tree Enamel Key Fob", es: "Llavero Esmaltado Oso y Madroño", fr: "Porte-Clés Émaillé Ours et Arbousier",
+          de: "Bär & Erdbeerbaum Emaille-Schlüsselanhänger", ru: "Брелок «Медведь и земляничное дерево»", zh: "马德里熊与草莓树珐琅钥匙扣"
+        },
+        desc: {
+          en: "Gold-plated enamel keychain featuring Madrid's iconic El Oso y el Madroño emblem.",
+          es: "Llavero esmaltado con baño dorado del icónico símbolo de Madrid: El Oso y el Madroño.",
+          fr: "Porte-clés émaillé doré représentant le symbole emblématique de Madrid.",
+          de: "Vergoldeter Emaille-Schlüsselanhänger mit Madrids berühmtem Wahrzeichen.",
+          ru: "Позолоченный эмалевый брелок с главным символом Мадрида.",
+          zh: "镀金珐琅钥匙扣，精致还原马德里标志性“熊与草莓树”徽章。"
+        }
+      },
+      {
+        id: "m-print-granvia", cat: "art", price: 35, icon: "🖼️",
+        wiki: "en:Gran_Vía,_Madrid",
+        img: U("1539037116277-4db20889f2d4"),
+        name: {
+          en: "Gran Vía Golden Hour Fine Art Print (A4)", es: "Lámina Artística Gran Vía Atardecer (A4)", fr: "Tirage d'Art Gran Vía Heure Dorée (A4)",
+          de: "Gran Vía Golden Hour Kunstdruck (A4)", ru: "Арт-принт «Гран-Виа на закате» (A4)", zh: "Gran Vía 黄金时刻艺术微喷版画 (A4)"
+        },
+        desc: {
+          en: "Museum-grade archival cotton paper print by a local Madrid artist, packed in a protective travel tube.",
+          es: "Impresión en papel algodón de calidad museo por artista local, en tubo rígido de viaje.",
+          fr: "Impression d'art sur papier coton par un artiste madrilène, livrée en tube de voyage.",
+          de: "Kunstdruck auf Baumwollpapier eines Madrider Künstlers, sicher verpackt in einer Versandrolle.",
+          ru: "Печать музейного качества от мадридского художника в защитном тубусе для багажа.",
+          zh: "马德里本地艺术家作品，博物馆级棉纸印制，附便携防压画筒。"
+        }
+      },
+      {
+        id: "m-print-retiro", cat: "art", price: 35, icon: "🖼️",
+        wiki: "en:Palacio_de_Cristal_del_Retiro",
+        img: U("1560969184-10fe8719e047"),
+        name: {
+          en: "Retiro Crystal Palace Illustrated Print (A4)", es: "Lámina Ilustrada Palacio de Cristal (A4)", fr: "Affiche Illustrée Palais de Cristal (A4)",
+          de: "Retiro Kristallpalast Kunstdruck (A4)", ru: "Арт-принт «Хрустальный дворец Ретиро» (A4)", zh: "丽池公园水晶宫插画艺术版画 (A4)"
+        },
+        desc: {
+          en: "Warm architectural illustration of El Retiro's glass pavilion, packed in a protective travel tube.",
+          es: "Ilustración arquitectónica del Palacio de Cristal del Retiro, en tubo protector de viaje.",
+          fr: "Illustration architecturale du Palais de Cristal du Retiro, livrée en tube protecteur.",
+          de: "Architektur-Illustration des Kristallpalasts im Retiro-Park, verpackt in einer Reiserolle.",
+          ru: "Архитектурная иллюстрация Хрустального дворца в защитном тубусе для путешествий.",
+          zh: "丽池公园水晶宫建筑插画版画，附硬质旅行保护筒，轻松带回家。"
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 5. BUCKET LIST, EVENTS, COOKING & DAY TRIPS (6 LANGUAGES)
+    // =========================================================================
     const BUCKET_LIST = [
-      { id: "b1", img: U("1539037116277-4db20889f2d4", 400), en: "Walk Madrid's colorful streets & stop for tapas along the way", es: "Piérdete caminando por las calles de Madrid y tapea por el camino", de: "Schlendere durch Madrids bunte Straßen und iss unterwegs Tapas", zh: "漫步马德里色彩斑斓的街头，随心停下来吃 Tapas" },
-      { id: "b2", img: U("1525351484163-7529414344d8", 400), en: "Have Pan con tomate (toast with tomato) for breakfast", es: "Desayuna una tostada con tomate rallado y aceite de oliva", de: "Genieße Pan con Tomate (Toast mit Tomate) zum Frühstück", zh: "早餐点一份经典的西红柿橄榄油烤面包" },
-      { id: "b3", img: U("1510693206972-df098062cb71", 400), en: "Taste classic Tortilla de patatas (Spanish omelette)", es: "Prueba una buena tortilla de patatas (¡el gran debate!)", de: "Probiere eine echte Tortilla de Patatas (Kartoffelomelett)", zh: "品尝正宗的西班牙土豆鸡蛋饼" },
-      { id: "b4", img: U("1510812431401-41d2bd2722f3", 400), en: "Sip a Vermut (herbal vermouth) as a midday aperitif", es: "Toma un vermut de aperitivo con hielo y naranja", de: "Trinke einen Wermut (Vermut) als typischen Aperitif", zh: "午间餐前喝一杯加冰和橙片的西班牙苦艾酒" },
-      { id: "b5", img: U("1533900298318-6b8da08a523e", 400), en: "Explore El Rastro, Madrid's Sunday morning flea market", es: "Recorre El Rastro un domingo por la mañana", de: "Besuche am Sonntagmorgen den Flohmarkt El Rastro", zh: "周日上午逛一逛 El Rastro 露天跳蚤市场" },
-      { id: "b6", img: U("1543783207-ec64e4d95325", 400), en: "Eat a Bocadillo de calamares (calamari sandwich) in Plaza Mayor", es: "Cómete un bocadillo de calamares en la Plaza Mayor", de: "Iss ein Bocadillo de Calamares auf der Plaza Mayor", zh: "在马约尔广场吃一个经典的炸鱿鱼圈三明治" },
-      { id: "b7", img: U("1504674900247-0877df9cc836", 400), en: "Tapas-hop down Cava Baja & try Huevos Rotos at Casa Lucio", es: "Ve de tapas por Cava Baja y prueba los huevos rotos en Casa Lucio", de: "Tapas-Hopping auf der Cava Baja & Huevos Rotos bei Casa Lucio", zh: "在 Cava Baja 街打卡 Tapas，并在 Casa Lucio 尝碎蛋薯条" },
-      { id: "b8", img: U("1511192336575-5a79af67a629", 400), en: "Discover poets in Barrio de las Letras & jazz on C/ de las Huertas", es: "Descubre versos en Barrio de las Letras y jazz en C/ Huertas", de: "Entdecke Dichter im Barrio de las Letras & Jazz auf C/ de las Huertas", zh: "在文学区寻找诗句，并在 Huertas 街听一场爵士乐" }
+      { id: "b1", wiki: "en:Gran_Vía,_Madrid", img: U("1539037116277-4db20889f2d4", 400),
+        en: "Walk Madrid's colorful streets & stop for tapas along the way",
+        es: "Piérdete caminando por las calles de Madrid y tapea por el camino",
+        fr: "Flânez dans les rues colorées de Madrid et arrêtez-vous pour des tapas",
+        de: "Schlendere durch Madrids bunte Straßen und iss unterwegs Tapas",
+        ru: "Прогуляйтесь по ярким улицам Мадрида с остановками на тапас",
+        zh: "漫步马德里色彩斑斓的街头，随心停下来吃 Tapas" },
+      { id: "b2", img: U("1525351484163-7529414344d8", 400),
+        en: "Have Pan con tomate (toast with tomato) for breakfast",
+        es: "Desayuna una tostada con tomate rallado y aceite de oliva",
+        fr: "Prenez un Pan con tomate (pain grillé à la tomate) au petit-déjeuner",
+        de: "Genieße Pan con Tomate (Toast mit Tomate) zum Frühstück",
+        ru: "Позавтракайте тостом с тертыми томатами и оливковым маслом",
+        zh: "早餐点一份经典的西红柿橄榄油烤面包" },
+      { id: "b3", img: U("1510693206972-df098062cb71", 400),
+        en: "Taste classic Tortilla de patatas (Spanish omelette)",
+        es: "Prueba una buena tortilla de patatas (¡el gran debate!)",
+        fr: "Goûtez une vraie Tortilla de patatas (omelette espagnole)",
+        de: "Probiere eine echte Tortilla de Patatas (Kartoffelomelett)",
+        ru: "Попробуйте классическую испанскую тортилью с картофелем",
+        zh: "品尝正宗的西班牙土豆鸡蛋饼" },
+      { id: "b4", img: U("1510812431401-41d2bd2722f3", 400),
+        en: "Sip a Vermut (herbal vermouth) as a midday aperitif",
+        es: "Toma un vermut de aperitivo con hielo y naranja",
+        fr: "Sirotez un Vermut (vermouth aux herbes) à l'apéritif",
+        de: "Trinke einen Wermut (Vermut) als typischen Aperitif",
+        ru: "Выпейте вермут со льдом и апельсином в качестве аперитива",
+        zh: "午间餐前喝一杯加冰和橙片的西班牙苦艾酒" },
+      { id: "b5", img: U("1533900298318-6b8da08a523e", 400),
+        en: "Explore El Rastro, Madrid's Sunday morning flea market",
+        es: "Recorre El Rastro un domingo por la mañana",
+        fr: "Explorez El Rastro, le marché aux puces du dimanche matin",
+        de: "Besuche am Sonntagmorgen den Flohmarkt El Rastro",
+        ru: "Посетите воскресный блошиный рынок El Rastro",
+        zh: "周日上午逛一逛 El Rastro 露天跳蚤市场" },
+      { id: "b6", wiki: "en:Plaza_Mayor,_Madrid", img: U("1543783207-ec64e4d95325", 400),
+        en: "Eat a Bocadillo de calamares (calamari sandwich) in Plaza Mayor",
+        es: "Cómete un bocadillo de calamares en la Plaza Mayor",
+        fr: "Mangez un Bocadillo de calamares sur la Plaza Mayor",
+        de: "Iss ein Bocadillo de Calamares auf der Plaza Mayor",
+        ru: "Попробуйте сэндвич с кальмарами на площади Plaza Mayor",
+        zh: "在马约尔广场吃一个经典的炸鱿鱼圈三明治" },
+      { id: "b7", img: U("1504674900247-0877df9cc836", 400),
+        en: "Tapas-hop down Cava Baja & try Huevos Rotos at Casa Lucio",
+        es: "Ve de tapas por Cava Baja y prueba los huevos rotos en Casa Lucio",
+        fr: "Faites la tournée des tapas sur Cava Baja & Huevos Rotos chez Casa Lucio",
+        de: "Tapas-Hopping auf der Cava Baja & Huevos Rotos bei Casa Lucio",
+        ru: "Пройдитесь по барам Cava Baja и попробуйте Huevos Rotos в Casa Lucio",
+        zh: "在 Cava Baja 街打卡 Tapas，并在 Casa Lucio 尝碎蛋薯条" },
+      { id: "b8", img: U("1511192336575-5a79af67a629", 400),
+        en: "Discover poets in Barrio de las Letras & jazz on C/ de las Huertas",
+        es: "Descubre versos en Barrio de las Letras y jazz en C/ Huertas",
+        fr: "Découvrez les poètes du Barrio de las Letras & le jazz rue Huertas",
+        de: "Entdecke Dichter im Barrio de las Letras & Jazz auf C/ de las Huertas",
+        ru: "Откройте стихи в Barrio de las Letras и джаз на улице Huertas",
+        zh: "在文学区寻找诗句，并在 Huertas 街听一场爵士乐" }
     ];
 
     const EVENTS_LINKS = [
-      { icon: "📅", url: "https://www.esmadrid.com/en/whats-on-madrid", title: { en: "EsMadrid Official Events Calendar", es: "Agenda Oficial EsMadrid", de: "EsMadrid Eventkalender", zh: "EsMadrid 马德里官方活动日历" }, desc: { en: "Concerts, festivals, and exhibitions happening right now.", es: "Conciertos, festivales y exposiciones actuales.", de: "Aktuelle Konzerte, Festivals und Ausstellungen.", zh: "实时查询音乐会、节庆与展览。" } },
-      { icon: "🕯️", url: "https://feverup.com/en/madrid", title: { en: "Fever Madrid & Candlelight Concerts", es: "Fever Madrid y Candlelight", de: "Fever Madrid & Candlelight", zh: "Fever 体验与烛光音乐会" }, desc: { en: "Immersive art shows, rooftops, and candlelit classical concerts.", es: "Experiencias inmersivas, azoteas y conciertos Candlelight.", de: "Immersive Shows, Rooftops und Konzerte bei Kerzenschein.", zh: "沉浸式艺术展与浪漫烛光音乐会。" } },
-      { icon: "🎼", url: "https://www.teatroreal.es/en", title: { en: "Teatro Real (Royal Opera House)", es: "Teatro Real (Ópera)", de: "Teatro Real (Königliche Oper)", zh: "马德里皇家歌剧院" }, desc: { en: "World-class opera, ballet, and concerts in Plaza de Oriente.", es: "Ópera, ballet y conciertos de primer nivel junto a Ópera.", de: "Weltklasse-Oper, Ballett und Konzerte an der Plaza de Oriente.", zh: "世界级歌剧、芭蕾与交响音乐会。" } },
-      { icon: "⚽", url: "https://www.realmadrid.com/en-US/tickets", title: { en: "Real Madrid Tickets & Bernabéu Tour", es: "Entradas Real Madrid y Tour", de: "Real Madrid Tickets & Tour", zh: "皇家马德里球赛与球场门票" }, desc: { en: "Official portal for stadium tours and home matches.", es: "Portal oficial para el Tour Bernabéu y partidos.", de: "Offizielles Portal für Stadiontouren und Heimspiele.", zh: "官方渠道预订伯纳乌参观与比赛门票。" } }
+      { icon: "📅", url: "https://www.esmadrid.com/en/whats-on-madrid",
+        title: { en: "EsMadrid Official Agenda", es: "Agenda Oficial EsMadrid", fr: "Agenda Officiel EsMadrid", de: "EsMadrid Eventkalender", ru: "Официальная афиша EsMadrid", zh: "EsMadrid 马德里官方活动日历" },
+        desc: { en: "Concerts, festivals, and exhibitions happening right now.", es: "Conciertos, festivales y exposiciones actuales.", fr: "Concerts, festivals et expositions du moment.", de: "Aktuelle Konzerte, Festivals und Ausstellungen.", ru: "Концерты, фестивали и выставки в Мадриде.", zh: "实时查询音乐会、节庆与展览。" } },
+      { icon: "🕯️", url: "https://feverup.com/en/madrid",
+        title: { en: "Fever Madrid & Candlelight", es: "Fever Madrid y Candlelight", fr: "Fever Madrid & Candlelight", de: "Fever Madrid & Candlelight", ru: "Fever Madrid и концерты при свечах", zh: "Fever 体验与烛光音乐会" },
+        desc: { en: "Immersive art shows, rooftops, and candlelit classical concerts.", es: "Experiencias inmersivas, azoteas y conciertos Candlelight.", fr: "Expériences immersives, rooftops et concerts à la bougie.", de: "Immersive Shows, Rooftops und Konzerte bei Kerzenschein.", ru: "Иммерсивные шоу, крыши и концерты при свечах.", zh: "沉浸式艺术展与浪漫烛光音乐会。" } },
+      { icon: "📰", url: "https://www.timeout.com/madrid",
+        title: { en: "Time Out Madrid", es: "Time Out Madrid", fr: "Time Out Madrid", de: "Time Out Madrid", ru: "Time Out Мадрид", zh: "Time Out 马德里城市指南" },
+        desc: { en: "Weekly picks for pop-ups, galleries, theater, and nightlife.", es: "Recomendaciones semanales de cultura, teatro y planes.", fr: "Sélection hebdomadaire d'expos, théâtre et sorties.", de: "Wöchentliche Tipps für Pop-ups, Kunst und Nachtleben.", ru: "Еженедельные подборки выставок, театра и вечеринок.", zh: "每周精选快闪店、画廊、戏剧与夜生活。" } }
     ];
 
     const COOKING_LINKS = [
-      { icon: "🥘", url: "https://cookingpoint.es/", title: { en: "Cooking Point — Paella & Tapas Classes", es: "Cooking Point — Clases de Paella y Tapas", de: "Cooking Point — Paella- & Tapas-Kurse", zh: "Cooking Point 海鲜饭与 Tapas 烹饪课" }, desc: { en: "Hands-on English-friendly classes with local market visits.", es: "Clases prácticas de paella y tapas con visita al mercado.", de: "Interaktive Kochkurse inklusive Marktbesuch im Zentrum.", zh: "市中心互动烹饪课，含当地菜市场采购。" } },
-      { icon: "🍷", url: "https://devourtours.com/destinations/spain/madrid/", title: { en: "Devour Tours — Madrid Food Walks", es: "Devour Tours — Rutas Gastronómicas", de: "Devour Tours — Kulinarische Touren", zh: "Devour Tours 地道美食徒步导览" }, desc: { en: "Small-group tapas walks visiting family-run historic taverns.", es: "Rutas en grupos pequeños por tabernas familiares históricas.", de: "Kleine kulinarische Touren zu familiengeführten Tavernen.", zh: "小团美食探索之旅，深入家族百年酒馆。" } },
-      { icon: "👨‍🍳", url: "https://www.cozymeal.com/madrid/cooking-classes", title: { en: "Cozymeal Madrid Cooking Classes", es: "Clases de Cocina Cozymeal Madrid", de: "Cozymeal Kochkurse Madrid", zh: "Cozymeal 马德里私厨烹饪课" }, desc: { en: "Chef-led Spanish culinary workshops and sangria tastings.", es: "Talleres culinarios con chefs locales y catas de sangría.", de: "Spanische Koch-Workshops mit lokalen Köchen.", zh: "本地主厨带队的西班牙料理与桑格利亚酒体验。" } },
-      { icon: "✨", url: "https://www.airbnb.com/s/Madrid--Spain/experiences", title: { en: "Airbnb Experiences Madrid", es: "Experiencias Airbnb en Madrid", de: "Airbnb Entdeckungen Madrid", zh: "Airbnb 马德里本地达人体验" }, desc: { en: "Local-hosted tapas crawls, flamenco workshops, and bike tours.", es: "Rutas de tapas, talleres de flamenco y tours con locales.", de: "Tapas-Touren, Flamenco-Workshops und Fahrradtouren.", zh: "当地达人带队的美食、弗拉门戈与骑行体验。" } }
+      { icon: "🥘", url: "https://cookingpoint.es/",
+        title: { en: "Cooking Point — Paella & Tapas", es: "Cooking Point — Paella y Tapas", fr: "Cooking Point — Paella & Tapas", de: "Cooking Point — Paella & Tapas", ru: "Cooking Point — Паэлья и Тапас", zh: "Cooking Point 海鲜饭与 Tapas 烹饪课" },
+        desc: { en: "Hands-on classes with local market visits in central Madrid.", es: "Clases prácticas de paella y tapas con visita al mercado.", fr: "Cours pratiques de paella et tapas avec visite du marché.", de: "Interaktive Kochkurse inklusive Marktbesuch im Zentrum.", ru: "Практические мастер-классы с походом на местный рынок.", zh: "市中心互动烹饪课，含当地菜市场采购。" } },
+      { icon: "🍷", url: "https://devourtours.com/destinations/spain/madrid/",
+        title: { en: "Devour Tours — Madrid Food Walks", es: "Devour Tours — Rutas Gastronómicas", fr: "Devour Tours — Balades Gourmandes", de: "Devour Tours — Kulinarische Touren", ru: "Devour Tours — Гастротуры по Мадриду", zh: "Devour Tours 地道美食徒步导览" },
+        desc: { en: "Small-group tapas walks visiting family-run historic taverns.", es: "Rutas en grupos pequeños por tabernas familiares históricas.", fr: "Visites gastronomiques en petit groupe dans des tavernes familiales.", de: "Kleine kulinarische Touren zu familiengeführten Tavernen.", ru: "Гастропрогулки в малых группах по семейным тавернам.", zh: "小团美食探索之旅，深入家族百年酒馆。" } }
     ];
 
     const DAY_TRIPS = [
       {
-        id: "trip-avila",
-        name: "Ávila",
-        transit: "Renfe Media Distancia • Príncipe Pío (~1h 30m)",
+        id: "trip-avila", name: "Ávila", wiki: "en:Ávila,_Spain",
+        transit: "Renfe • Príncipe Pío (~1h 30m)",
         img: U("1558642452-9d2a7deb7f62", 900),
         mapsQuery: "Murallas de Avila, Spain",
         desc: {
-          en: "Walk atop the 11th-century Medieval City Walls, visit Spain's first Gothic Cathedral, snap panoramic photos at Los Cuatro Postes, and feast on Chuletón de Ávila.",
+          en: "Walk atop the 11th-century Medieval City Walls, visit Spain's first Gothic Cathedral, snap photos at Los Cuatro Postes, and feast on Chuletón de Ávila.",
           es: "Recorre las Murallas medievales del siglo XI, la Catedral gótica, el mirador de Los Cuatro Postes y disfruta de un buen Chuletón de Ávila.",
-          de: "Spaziere auf der Stadtmauer aus dem 11. Jh., besuche die gotische Kathedrale, den Aussichtspunkt Los Cuatro Postes und probiere Chuletón de Ávila.",
+          fr: "Marchez sur les remparts médiévaux du XIe siècle, visitez la cathédrale gothique et dégustez le célèbre Chuletón de Ávila.",
+          de: "Spaziere auf der Stadtmauer aus dem 11. Jh., besuche die gotische Kathedrale und probiere Chuletón de Ávila.",
+          ru: "Пройдитесь по средневековым стенам XI века, посетите готический собор и попробуйте стейк Chuletón de Ávila.",
           zh: "登临11世纪保存最完整的欧洲古城墙，参观西班牙首座哥特式大教堂与四柱观景台，品尝招牌炭烤大牛排。"
         }
       },
       {
-        id: "trip-toledo",
-        name: "Toledo",
-        transit: "Renfe Avant High-Speed • Atocha (~33 min)",
+        id: "trip-toledo", name: "Toledo", wiki: "en:Toledo,_Spain",
+        transit: "Renfe Avant • Atocha (~33 min)",
         img: U("1558370781-d6196949e317", 900),
         mapsQuery: "Toledo, Spain",
         desc: {
           en: "The hilltop 'City of Three Cultures'—winding medieval alleys, El Greco masterpieces, the towering Alcázar fortress, and artisan marzipan.",
           es: "La 'Ciudad de las Tres Culturas': callejuelas medievales, obras de El Greco, el imponente Alcázar y mazapán artesanal.",
+          fr: "La « Ville des Trois Cultures » : ruelles médiévales, chefs-d'œuvre du Greco, Alcázar et massepain artisanal.",
           de: "Die 'Stadt der drei Kulturen' – mittelalterliche Gassen, El-Greco-Kunst, die Alcázar-Festung und handgemachtes Marzipan.",
+          ru: "«Город трех культур»: средневековые улочки, шедевры Эль Греко, крепость Алькасар и марципан.",
           zh: "山顶上的“三文化之城”——中世纪迷宫街巷、埃尔·格列柯名画、阿尔卡萨城堡与手工杏仁糖。"
         }
       },
       {
-        id: "trip-segovia",
-        name: "Segovia",
-        transit: "Renfe Avant High-Speed • Chamartín (~28 min)",
+        id: "trip-segovia", name: "Segovia", wiki: "en:Segovia",
+        transit: "Renfe Avant • Chamartín (~28 min)",
         img: U("1560969184-10fe8719e047", 900),
         mapsQuery: "Aqueduct of Segovia, Spain",
         desc: {
           en: "Home to the monumental Roman Aqueduct, the fairytale Alcázar castle, and Segovia's legendary wood-roasted cochinillo (suckling pig).",
           es: "Famosa por su imponente Acueducto Romano, el Alcázar de cuento y el legendario cochinillo asado.",
+          fr: "Célèbre pour son aqueduc romain monumental, son Alcázar de conte de fées et son cochon de lait rôti.",
           de: "Berühmt für das monumentale römische Aquädukt, das Märchenschloss Alcázar und knuspriges Spanferkel.",
+          ru: "Знаменита грандиозным римским акведуком, сказочным замком Алькасар и запеченным поросенком.",
           zh: "拥有宏伟的古罗马输水道、童话般的阿尔卡萨城堡与传奇烤乳猪。"
         }
       }
     ];
 
     // =========================================================================
-    // 4. STATE & PERSISTENCE
+    // 6. STATE & PERSISTENCE
     // =========================================================================
     const state = {
       lang: localStorage.getItem('madrid_guide_lang') || 'en',
       tab: 'eat',
       eatCat: 'all',
       nightCat: 'all',
+      boutiqueCat: 'all',
+      teeSize: 'M',
       search: '',
       deviceMode: 'desktop',
       favorites: JSON.parse(localStorage.getItem('madrid_guide_favs') || '[]'),
-      bucketDone: JSON.parse(localStorage.getItem('madrid_guide_bucket') || '[]')
+      bucketDone: JSON.parse(localStorage.getItem('madrid_guide_bucket') || '[]'),
+      cart: JSON.parse(localStorage.getItem('madrid_guide_cart') || '[]'),
+      deliveryOpt: 'delOpt1',
+      guestName: '',
+      stayDates: '',
+      specialReq: '',
+      showHostCalc: false
     };
 
     const t = key => (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
     const mapsLink = item => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapsQuery || `${item.name}, ${item.address || 'Madrid'}`)}`;
 
     // =========================================================================
-    // 5. AUTOMATIC DEVICE DETECTION (< 768px Phone, 768-1024px Tablet, > 1024px Desktop)
+    // 7. AUTOMATIC DEVICE DETECTION & LIVE CLOCK
     // =========================================================================
     function detectDevice() {
       const w = window.innerWidth;
@@ -1542,24 +2094,22 @@
     function updateMadridClock() {
       try {
         const timeStr = new Intl.DateTimeFormat('en-GB', {
-          timeZone: 'Europe/Madrid',
-          hour: '2-digit',
-          minute: '2-digit',
-          hour12: false
+          timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit', hour12: false
         }).format(new Date());
         document.querySelectorAll('.madrid-clock').forEach(el => { el.textContent = timeStr; });
       } catch (e) {}
     }
 
     // =========================================================================
-    // 6. NAVIGATION & LANGUAGE
+    // 8. NAVIGATION & LANGUAGE
     // =========================================================================
     const NAV_TABS = [
       { id: 'eat', key: 'navEat', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>' },
       { id: 'night', key: 'navNight', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 22h8"/><path d="M12 11v11"/><path d="M19 3H5l7 8 7-8z"/></svg>' },
       { id: 'sights', key: 'navSights', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-8h6v8"/></svg>' },
       { id: 'exp', key: 'navExp', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>' },
-      { id: 'trips', key: 'navTrips', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="M8 19l-2 3"/><path d="M18 22l-2-3"/></svg>' }
+      { id: 'boutique', key: 'navBoutique', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>' },
+      { id: 'trips', key: 'navTrips', icon: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/></svg>' }
     ];
 
     function setLanguage(lang) {
@@ -1582,33 +2132,41 @@
       });
       document.querySelectorAll('.lang-btn').forEach(btn => {
         const active = btn.getAttribute('data-lang-btn') === state.lang;
-        btn.className = `lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition ${
-          active ? 'bg-navy text-white shadow-sm' : 'text-navy/70 hover:text-navy'
+        btn.className = `lang-btn px-2 py-1 rounded-lg text-[11px] font-bold transition ${
+          active ? 'bg-navy text-white shadow-xs' : 'text-navy/70 hover:text-navy'
         }`;
       });
       updateDeviceBadge();
-      updateSavedBadges();
+      updateBadges();
     }
 
     function renderNavs() {
+      const cartQty = getCartCount();
       document.getElementById('sidebar-nav-list').innerHTML = NAV_TABS.map(tab => {
         const active = state.tab === tab.id;
-        return `<button onclick="setTab('${tab.id}')" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold transition ${active ? 'bg-terracotta text-white shadow-md' : 'text-alabaster/80 hover:bg-white/10 hover:text-white'}">${tab.icon}<span>${t(tab.key)}</span></button>`;
+        return `<button onclick="setTab('${tab.id}')" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl text-sm font-semibold transition ${active ? 'bg-terracotta text-white shadow-md' : 'text-alabaster/80 hover:bg-white/10 hover:text-white'}">
+          <span class="flex items-center gap-3">${tab.icon}<span>${t(tab.key)}</span></span>
+          ${tab.id === 'boutique' && cartQty > 0 ? `<span class="px-2 py-0.5 text-[11px] rounded-full bg-gold text-navy font-bold">${cartQty}</span>` : ''}
+        </button>`;
       }).join('');
 
       document.getElementById('tablet-nav').innerHTML = NAV_TABS.map(tab => {
         const active = state.tab === tab.id;
-        return `<button onclick="setTab('${tab.id}')" class="shrink-0 flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition ${active ? 'bg-navy text-white shadow-sm' : 'bg-white text-navy/75 border border-navy/10 hover:border-terracotta/40'}">${tab.icon}<span>${t(tab.key)}</span></button>`;
+        return `<button onclick="setTab('${tab.id}')" class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition ${active ? 'bg-navy text-white shadow-sm' : 'bg-white text-navy/75 border border-navy/10 hover:border-terracotta/40'}">${tab.icon}<span>${t(tab.key)}</span></button>`;
       }).join('');
 
       document.getElementById('phone-bottom-nav').innerHTML = NAV_TABS.map(tab => {
         const active = state.tab === tab.id;
-        return `<button onclick="setTab('${tab.id}')" class="flex flex-col items-center justify-center py-1 px-1.5 rounded-xl transition min-w-[58px] ${active ? 'text-terracotta font-bold' : 'text-navy/55'}">${tab.icon}<span class="text-[10px] mt-0.5 truncate max-w-[64px]">${t(tab.key)}</span></button>`;
+        return `<button onclick="setTab('${tab.id}')" class="relative flex flex-col items-center justify-center py-1 px-1 rounded-xl transition min-w-[50px] ${active ? 'text-terracotta font-bold' : 'text-navy/55'}">
+          ${tab.icon}
+          <span class="text-[9px] mt-0.5 truncate max-w-[56px]">${t(tab.key)}</span>
+          ${tab.id === 'boutique' && cartQty > 0 ? `<span class="absolute top-0 right-1 w-4 h-4 rounded-full bg-gold text-navy text-[9px] font-bold flex items-center justify-center">${cartQty}</span>` : ''}
+        </button>`;
       }).join('');
     }
 
     // =========================================================================
-    // 7. FAVORITES, BUCKET LIST & TOAST
+    // 9. FAVORITES, BUCKET LIST, CART & TOAST
     // =========================================================================
     const isFav = id => state.favorites.includes(id);
 
@@ -1622,13 +2180,50 @@
         showToast(t('addedFav'));
       }
       localStorage.setItem('madrid_guide_favs', JSON.stringify(state.favorites));
-      updateSavedBadges();
+      updateBadges();
       renderMain();
       if (!document.getElementById('saved-drawer').classList.contains('hidden')) renderSavedDrawer();
     }
 
-    function updateSavedBadges() {
+    function getCartCount() {
+      return state.cart.reduce((sum, x) => sum + x.qty, 0);
+    }
+
+    function getCartTotal() {
+      return state.cart.reduce((sum, x) => {
+        const item = MERCH_ITEMS.find(m => m.id === x.id);
+        return sum + (item ? item.price * x.qty : 0);
+      }, 0);
+    }
+
+    function addToCart(id) {
+      const item = MERCH_ITEMS.find(m => m.id === id);
+      if (!item) return;
+      const size = item.hasSize ? state.teeSize : null;
+      const existing = state.cart.find(c => c.id === id && c.size === size);
+      if (existing) existing.qty += 1;
+      else state.cart.push({ id, size, qty: 1 });
+      localStorage.setItem('madrid_guide_cart', JSON.stringify(state.cart));
+      updateBadges();
+      renderNavs();
+      if (state.tab === 'boutique' && state.showHostCalc) renderMain();
+      showToast(t('addedToCart'));
+    }
+
+    function updateCartQty(idx, delta) {
+      if (!state.cart[idx]) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      localStorage.setItem('madrid_guide_cart', JSON.stringify(state.cart));
+      updateBadges();
+      renderNavs();
+      renderCartDrawer();
+      if (state.tab === 'boutique' && state.showHostCalc) renderMain();
+    }
+
+    function updateBadges() {
       document.querySelectorAll('.saved-count-badge').forEach(el => { el.textContent = state.favorites.length; });
+      document.querySelectorAll('.cart-count-badge').forEach(el => { el.textContent = getCartCount(); });
     }
 
     function toggleBucket(id) {
@@ -1648,34 +2243,32 @@
       toastTimer = setTimeout(() => {
         box.classList.remove('opacity-100');
         box.classList.add('opacity-0');
-      }, 2000);
+      }, 2200);
     }
 
     // =========================================================================
-    // 8. PHOTOGRAPHIC VENUE CARD COMPONENT (16:10 PHOTO + OVERLAYS)
+    // 10. PHOTOGRAPHIC VENUE CARD COMPONENT
     // =========================================================================
     function renderVenueCard(item) {
       const fav = isFav(item.id);
       const desc = item.desc[state.lang] || item.desc.en;
       const pill = item.badge || (item.noReservations ? t('noteNoRes') : '');
+      const imgSrc = (item.wiki && wikiCache[item.wiki]) ? wikiCache[item.wiki] : item.img;
 
       return `
-        <article onclick="openDetailModal('${item.id}')" class="venue-card group cursor-pointer bg-white rounded-2xl border border-navy/10 overflow-hidden flex flex-col justify-between shadow-sm">
+        <article onclick="openDetailModal('${item.id}')" class="editorial-card group cursor-pointer bg-white rounded-2xl border border-navy/10 overflow-hidden flex flex-col justify-between shadow-xs">
           <div>
-            <!-- 16:10 Photo Header -->
             <div class="relative aspect-[16/10] w-full overflow-hidden bg-navy/10">
-              <img src="${item.img}" alt="${item.name}" loading="lazy"
+              <img src="${imgSrc}" ${item.wiki ? `data-wiki="${item.wiki}"` : ''} alt="${item.name}" loading="lazy"
                    onerror="handleImgError(this, '${item.icon || '🇪🇸'}')"
                    class="card-photo w-full h-full object-cover" />
-              <div class="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-navy/20 pointer-events-none"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-navy/55 via-transparent to-navy/20 pointer-events-none"></div>
 
-              <!-- Top-Left Category/Badge Pill -->
               ${pill ? `
-                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/90 backdrop-blur-xs text-navy shadow-sm">
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/92 backdrop-blur-xs text-navy shadow-sm">
                   ${pill}
                 </span>` : ''}
 
-              <!-- Top-Right Favorite Heart -->
               <button onclick="toggleFav('${item.id}', event)" class="absolute top-3 right-3 p-2 rounded-full bg-white/90 backdrop-blur-xs hover:bg-white shadow-md transition" aria-label="Favorite">
                 <svg class="w-4 h-4 transition ${fav ? 'text-terracotta fill-terracotta scale-110' : 'text-navy/50 fill-none stroke-current'}" stroke-width="2" viewBox="0 0 24 24">
                   <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
@@ -1683,7 +2276,6 @@
               </button>
             </div>
 
-            <!-- Card Body -->
             <div class="p-4 sm:p-5">
               <h3 class="font-serif text-lg font-bold text-navy leading-snug mb-1.5">${item.name}</h3>
               <p class="text-sm text-navy/75 leading-relaxed line-clamp-3">${desc}</p>
@@ -1698,11 +2290,9 @@
               </p>` : ''}
 
             <div class="flex flex-wrap items-center gap-1.5" onclick="event.stopPropagation()">
-              <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-navy text-white text-xs font-semibold hover:bg-navyLight transition">
-                Maps
-              </a>
-              ${item.phone ? `<a href="tel:${item.phone.replace(/\s+/g, '')}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-sand text-navy text-xs font-semibold hover:bg-saffron/25 transition">📞 ${t('callNow')}</a>` : ''}
-              ${item.website ? `<a href="${item.website}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-olive/15 text-olive text-xs font-semibold hover:bg-olive/25 transition">🌐 ${t('visitSite')}</a>` : ''}
+              <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-navy text-white text-xs font-semibold hover:bg-navyLight transition">Maps</a>
+              ${item.phone ? `<a href="tel:${item.phone.replace(/\s+/g, '')}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-cream text-navy text-xs font-semibold hover:bg-gold/25 transition">📞 ${t('callNow')}</a>` : ''}
+              ${item.website ? `<a href="${item.website}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-sage/15 text-sage text-xs font-semibold hover:bg-sage/25 transition">🌐 ${t('visitSite')}</a>` : ''}
               ${item.ig ? `<a href="https://instagram.com/${item.ig}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-terracotta/10 text-terracotta text-xs font-semibold hover:bg-terracotta/20 transition">@${item.ig}</a>` : ''}
             </div>
           </div>
@@ -1711,7 +2301,7 @@
     }
 
     // =========================================================================
-    // 9. TAB RENDERERS
+    // 11. TAB RENDERERS
     // =========================================================================
     function renderMain() {
       const container = document.getElementById('main-content');
@@ -1719,8 +2309,11 @@
       else if (state.tab === 'night') container.innerHTML = renderNightTab();
       else if (state.tab === 'sights') container.innerHTML = renderSightsTab();
       else if (state.tab === 'exp') container.innerHTML = renderExpTab();
+      else if (state.tab === 'boutique') container.innerHTML = renderBoutiqueTab();
       else if (state.tab === 'trips') container.innerHTML = renderTripsTab();
+
       updateMadridClock();
+      hydrateWikiImages();
     }
 
     function renderEatTab() {
@@ -1735,28 +2328,27 @@
       ];
 
       const q = state.search.trim().toLowerCase();
-      // If user types in global search, search across ALL venues in the guide
       const list = q
         ? VENUES.filter(v => `${v.name} ${v.address || ''} ${v.desc[state.lang] || ''} ${v.badge || ''}`.toLowerCase().includes(q))
         : VENUES.filter(v => v.tab === 'eat' && (state.eatCat === 'all' || v.cat === state.eatCat));
 
+      const heroSrc = wikiCache['en:Gran_Vía,_Madrid'] || U('1539037116277-4db20889f2d4', 1400);
+
       return `
-        <!-- FULL-BLEED MADRID HERO BANNER -->
         <section class="relative rounded-3xl overflow-hidden shadow-xl mb-7 min-h-[280px] sm:min-h-[340px] flex items-end bg-navy">
-          <img src="${HERO_IMG}" alt="Madrid Gran Vía Skyline" onerror="handleImgError(this, '🇪🇸')"
+          <img src="${heroSrc}" data-wiki="en:Gran_Vía,_Madrid" alt="Gran Vía Madrid" onerror="handleImgError(this, '🇪🇸')"
                class="absolute inset-0 w-full h-full object-cover" />
           <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/55 to-navy/20"></div>
 
           <div class="relative z-10 w-full p-6 sm:p-10 flex flex-col md:flex-row md:items-end justify-between gap-5">
             <div class="max-w-2xl">
-              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-saffron text-xs font-bold uppercase tracking-wide mb-3">
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-gold text-xs font-bold uppercase tracking-wide mb-3">
                 ❤️ ${t('heroBadge')}
               </span>
               <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight mb-2.5">${t('heroTitle')}</h1>
               <p class="text-sm sm:text-base text-white/85 leading-relaxed">${t('heroSubtitle')}</p>
             </div>
 
-            <!-- Glassmorphic Live Clock Card -->
             <div class="shrink-0 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-5 py-3.5 text-white flex items-center gap-3.5 self-start md:self-end">
               <span class="text-2xl">🕒</span>
               <div>
@@ -1767,14 +2359,13 @@
           </div>
         </section>
 
-        <!-- COMPACT GUEST ESSENTIALS STRIP -->
         <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-7">
           <div class="bg-white rounded-2xl p-4 border border-navy/10 shadow-xs">
             <p class="font-bold text-xs text-terracotta uppercase tracking-wide mb-1">🍽️ ${t('essMealTitle')}</p>
             <p class="text-xs text-navy/75 leading-relaxed">${t('essMealDesc')}</p>
           </div>
           <div class="bg-white rounded-2xl p-4 border border-navy/10 shadow-xs">
-            <p class="font-bold text-xs text-olive uppercase tracking-wide mb-1">🚇 ${t('essMetroTitle')}</p>
+            <p class="font-bold text-xs text-sage uppercase tracking-wide mb-1">🚇 ${t('essMetroTitle')}</p>
             <p class="text-xs text-navy/75 leading-relaxed">${t('essMetroDesc')}</p>
           </div>
           <div class="bg-white rounded-2xl p-4 border border-navy/10 shadow-xs">
@@ -1782,13 +2373,12 @@
             <p class="text-xs text-navy/75 leading-relaxed">${t('essEmergDesc')}</p>
           </div>
           <div class="bg-white rounded-2xl p-4 border border-navy/10 shadow-xs">
-            <p class="font-bold text-xs text-saffron uppercase tracking-wide mb-1">💧 ${t('essTipTitle')}</p>
+            <p class="font-bold text-xs text-gold uppercase tracking-wide mb-1">💧 ${t('essTipTitle')}</p>
             <p class="text-xs text-navy/75 leading-relaxed">${t('essTipDesc')}</p>
           </div>
         </section>
 
-        <!-- LIVE SEARCH + CATEGORY FILTER BAR -->
-        <div class="bg-white rounded-2xl border border-navy/10 p-4 mb-6 shadow-sm space-y-3">
+        <div class="bg-white rounded-2xl border border-navy/10 p-4 mb-6 shadow-xs space-y-3">
           <div class="relative">
             <svg class="w-4 h-4 text-navy/40 absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <input type="text" value="${state.search}" oninput="state.search=this.value; renderMain();" placeholder="${t('searchPlaceholder')}"
@@ -1798,7 +2388,7 @@
             <div class="flex gap-2 overflow-x-auto no-scrollbar pb-0.5">
               ${cats.map(c => `
                 <button onclick="state.eatCat='${c.id}'; renderMain();" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold transition ${
-                  state.eatCat === c.id ? 'bg-terracotta text-white shadow-sm' : 'bg-sand text-navy/75 hover:bg-saffron/20'
+                  state.eatCat === c.id ? 'bg-terracotta text-white shadow-sm' : 'bg-cream text-navy/75 hover:bg-gold/20'
                 }">${c.label}</button>
               `).join('')}
             </div>` : `<p class="text-xs font-bold text-terracotta">${t('searchResultsTitle')} (${list.length})</p>`}
@@ -1867,7 +2457,6 @@
     function renderExpTab() {
       const done = state.bucketDone.length;
       const pct = Math.round((done / BUCKET_LIST.length) * 100);
-      const wellness = VENUES.filter(v => v.tab === 'exp');
 
       return `
         <div class="mb-7">
@@ -1875,29 +2464,29 @@
           <p class="text-sm text-navy/65 mt-1.5">${t('expSub')}</p>
         </div>
 
-        <!-- INTERACTIVE PHOTO BUCKET LIST -->
-        <section class="bg-white rounded-3xl border border-navy/10 p-6 sm:p-7 shadow-sm mb-10">
+        <section class="bg-white rounded-3xl border border-navy/10 p-6 sm:p-7 shadow-xs mb-10">
           <div class="flex items-center justify-between gap-3 mb-3">
             <h2 class="font-serif text-2xl font-bold text-navy">✅ ${t('bucketHeading')}</h2>
             <span class="px-3 py-1 rounded-full bg-terracotta/15 text-terracotta text-xs font-bold">${done} / ${BUCKET_LIST.length} (${pct}%)</span>
           </div>
-          <div class="w-full h-2.5 rounded-full bg-sand overflow-hidden mb-5">
-            <div class="h-full bg-gradient-to-r from-terracotta to-saffron transition-all duration-500" style="width:${pct}%"></div>
+          <div class="w-full h-2.5 rounded-full bg-cream overflow-hidden mb-5">
+            <div class="h-full bg-gradient-to-r from-terracotta to-gold transition-all duration-500" style="width:${pct}%"></div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
             ${BUCKET_LIST.map(b => {
               const checked = state.bucketDone.includes(b.id);
+              const imgSrc = (b.wiki && wikiCache[b.wiki]) ? wikiCache[b.wiki] : b.img;
               return `
                 <button onclick="toggleBucket('${b.id}')" class="text-left flex items-center gap-3.5 p-3 rounded-2xl border transition ${
-                  checked ? 'bg-olive/10 border-olive/35' : 'bg-alabaster/70 border-navy/10 hover:border-terracotta/40'
+                  checked ? 'bg-sage/10 border-sage/35' : 'bg-alabaster/70 border-navy/10 hover:border-terracotta/40'
                 }">
                   <div class="relative w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-navy/10">
-                    <img src="${b.img}" alt="" loading="lazy" onerror="handleImgError(this, '✨')" class="w-full h-full object-cover" />
+                    <img src="${imgSrc}" ${b.wiki ? `data-wiki="${b.wiki}"` : ''} alt="" loading="lazy" onerror="handleImgError(this, '✨')" class="w-full h-full object-cover" />
                   </div>
                   <span class="flex-1 text-sm leading-snug ${checked ? 'line-through text-navy/50' : 'text-navy font-medium'}">${b[state.lang] || b.en}</span>
                   <span class="w-6 h-6 rounded-lg flex items-center justify-center shrink-0 border text-xs font-bold ${
-                    checked ? 'bg-olive border-olive text-white' : 'border-navy/25 bg-white'
+                    checked ? 'bg-sage border-sage text-white' : 'border-navy/25 bg-white'
                   }">${checked ? '✓' : ''}</span>
                 </button>
               `;
@@ -1905,12 +2494,11 @@
           </div>
         </section>
 
-        <!-- LOCAL EVENTS & TICKETS -->
         <section class="mb-10">
           <h2 class="font-serif text-2xl font-bold text-navy mb-4">🎟️ ${t('eventsHeading')}</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             ${EVENTS_LINKS.map(ev => `
-              <a href="${ev.url}" target="_blank" rel="noopener noreferrer" class="venue-card bg-white rounded-2xl border border-navy/10 p-5 shadow-sm flex flex-col justify-between">
+              <a href="${ev.url}" target="_blank" rel="noopener noreferrer" class="editorial-card bg-white rounded-2xl border border-navy/10 p-5 shadow-xs flex flex-col justify-between">
                 <div>
                   <div class="text-3xl mb-2.5">${ev.icon}</div>
                   <h3 class="font-serif text-base font-bold text-navy mb-1.5">${ev.title[state.lang] || ev.title.en}</h3>
@@ -1922,28 +2510,125 @@
           </div>
         </section>
 
-        <!-- COOKING CLASSES & FOOD TOURS -->
-        <section class="mb-10">
+        <section>
           <h2 class="font-serif text-2xl font-bold text-navy mb-4">🥘 ${t('cookingHeading')}</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             ${COOKING_LINKS.map(ck => `
-              <a href="${ck.url}" target="_blank" rel="noopener noreferrer" class="venue-card bg-white rounded-2xl border border-navy/10 p-5 shadow-sm flex flex-col justify-between">
+              <a href="${ck.url}" target="_blank" rel="noopener noreferrer" class="editorial-card bg-white rounded-2xl border border-navy/10 p-5 shadow-xs flex flex-col justify-between">
                 <div>
                   <div class="text-3xl mb-2.5">${ck.icon}</div>
                   <h3 class="font-serif text-base font-bold text-navy mb-1.5">${ck.title[state.lang] || ck.title.en}</h3>
                   <p class="text-xs text-navy/70 leading-relaxed mb-4">${ck.desc[state.lang] || ck.desc.en}</p>
                 </div>
-                <span class="text-xs font-bold text-olive">${t('bookTickets')} →</span>
+                <span class="text-xs font-bold text-sage">${t('bookTickets')} →</span>
               </a>
             `).join('')}
           </div>
         </section>
+      `;
+    }
 
-        <!-- WELLNESS, SWIMMING & SAUNAS -->
-        <section>
-          <h2 class="font-serif text-2xl font-bold text-navy mb-4">🌿 ${t('wellnessHeading')}</h2>
-          <div class="adaptive-grid">${wellness.map(renderVenueCard).join('')}</div>
+    function renderBoutiqueTab() {
+      const cats = [
+        { id: 'all', label: t('bCatAll') },
+        { id: 'wine', label: t('bCatWine') },
+        { id: 'gourmet', label: t('bCatGourmet') },
+        { id: 'merch', label: t('bCatMerch') },
+        { id: 'art', label: t('bCatArt') }
+      ];
+      const list = MERCH_ITEMS.filter(m => state.boutiqueCat === 'all' || m.cat === state.boutiqueCat);
+      const total = getCartTotal();
+      const keyHostFee = (total * 0.20).toFixed(2);
+      const ownerNet = (total * 0.80).toFixed(2);
+
+      return `
+        <!-- BOUTIQUE HERO -->
+        <section class="relative rounded-3xl overflow-hidden shadow-lg mb-7 bg-navy text-white p-6 sm:p-9">
+          <div class="absolute inset-0 bg-gradient-to-br from-navy via-navyLight/90 to-terracotta/70"></div>
+          <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-5">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold/25 border border-gold/40 text-gold text-xs font-bold uppercase tracking-wide mb-3">
+                ✨ ${t('boutiqueBadge')}
+              </span>
+              <h1 class="font-serif text-3xl sm:text-4xl font-bold mb-2">${t('boutiqueTitle')}</h1>
+              <p class="text-sm sm:text-base text-white/85 leading-relaxed">${t('boutiqueSubtitle')}</p>
+            </div>
+            <button onclick="openCartDrawer()" class="shrink-0 px-5 py-3.5 rounded-2xl bg-gold hover:bg-gold/90 text-navy font-bold text-sm shadow-lg transition flex items-center gap-2.5 self-start md:self-center">
+              <span>🛍️ ${t('cartTitle')}</span>
+              <span class="px-2 py-0.5 rounded-full bg-navy text-white text-xs">${getCartCount()} • €${total}</span>
+            </button>
+          </div>
         </section>
+
+        <!-- CATEGORY PILLS -->
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-6">
+          ${cats.map(c => `
+            <button onclick="state.boutiqueCat='${c.id}'; renderMain();" class="shrink-0 px-4 py-2 rounded-xl text-xs font-bold transition ${
+              state.boutiqueCat === c.id ? 'bg-terracotta text-white shadow-sm' : 'bg-white text-navy/75 border border-navy/10 hover:border-terracotta/40'
+            }">${c.label}</button>
+          `).join('')}
+        </div>
+
+        <!-- MERCH GRID -->
+        <div class="adaptive-grid mb-10">
+          ${list.map(item => {
+            const imgSrc = (item.wiki && wikiCache[item.wiki]) ? wikiCache[item.wiki] : item.img;
+            return `
+              <article class="editorial-card bg-white rounded-2xl border border-navy/10 overflow-hidden flex flex-col justify-between shadow-xs">
+                <div>
+                  <div class="relative aspect-[16/10] w-full overflow-hidden bg-navy/10">
+                    <img src="${imgSrc}" ${item.wiki ? `data-wiki="${item.wiki}"` : ''} alt="${item.name[state.lang] || item.name.en}" loading="lazy"
+                         onerror="handleImgError(this, '${item.icon}')" class="card-photo w-full h-full object-cover" />
+                    <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy/90 text-gold text-xs font-bold shadow-sm">€${item.price}</span>
+                  </div>
+                  <div class="p-4 sm:p-5">
+                    <h3 class="font-serif text-lg font-bold text-navy leading-snug mb-1.5">${item.name[state.lang] || item.name.en}</h3>
+                    <p class="text-sm text-navy/75 leading-relaxed">${item.desc[state.lang] || item.desc.en}</p>
+
+                    ${item.hasSize ? `
+                      <div class="mt-3 flex items-center gap-1.5">
+                        <span class="text-xs font-bold text-navy/60 mr-1">${t('sizeLabel')}:</span>
+                        ${['S', 'M', 'L', 'XL'].map(sz => `
+                          <button onclick="state.teeSize='${sz}'; renderMain();" class="px-2.5 py-1 rounded-lg text-xs font-bold border transition ${
+                            state.teeSize === sz ? 'bg-navy text-white border-navy' : 'bg-alabaster text-navy/70 border-navy/15'
+                          }">${sz}</button>
+                        `).join('')}
+                      </div>` : ''}
+                  </div>
+                </div>
+                <div class="px-4 sm:px-5 pb-4 pt-3 border-t border-navy/5">
+                  <button onclick="addToCart('${item.id}')" class="w-full py-2.5 rounded-xl bg-navy hover:bg-terracotta text-white text-xs font-bold transition shadow-xs">
+                    + ${t('addToCart')} (€${item.price})
+                  </button>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+
+        <!-- SUBTLE COLLAPSED-BY-DEFAULT HOST / CO-HOST 20% COMMISSION CALCULATOR -->
+        <div class="border-t border-navy/10 pt-5">
+          <button onclick="state.showHostCalc=!state.showHostCalc; renderMain();" class="text-xs font-semibold text-navy/50 hover:text-navy transition flex items-center gap-1.5">
+            <span>⚙️ ${t('hostCalcToggle')}</span>
+            <span>${state.showHostCalc ? '▲' : '▼'}</span>
+          </button>
+
+          ${state.showHostCalc ? `
+            <div class="mt-3 bg-cream/80 border border-navy/10 rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+              <div>
+                <p class="text-xs text-navy/60 font-semibold">${t('hostCalcCartTotal')}</p>
+                <p class="font-serif text-2xl font-bold text-navy mt-0.5">€${total.toFixed(2)}</p>
+              </div>
+              <div>
+                <p class="text-xs text-terracotta font-semibold">${t('hostCalcKeyHost')}</p>
+                <p class="font-serif text-2xl font-bold text-terracotta mt-0.5">€${keyHostFee}</p>
+              </div>
+              <div>
+                <p class="text-xs text-sage font-semibold">${t('hostCalcOwnerNet')}</p>
+                <p class="font-serif text-2xl font-bold text-sage mt-0.5">€${ownerNet}</p>
+              </div>
+            </div>` : ''}
+        </div>
       `;
     }
 
@@ -1955,32 +2640,165 @@
         </div>
 
         <div class="adaptive-grid">
-          ${DAY_TRIPS.map(tr => `
-            <article class="venue-card bg-white rounded-2xl border border-navy/10 overflow-hidden shadow-sm flex flex-col justify-between">
-              <div>
-                <div class="relative aspect-[16/10] w-full overflow-hidden bg-navy/10">
-                  <img src="${tr.img}" alt="${tr.name}" loading="lazy" onerror="handleImgError(this, '🏰')" class="card-photo w-full h-full object-cover" />
-                  <div class="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent"></div>
-                  <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[11px] font-bold text-navy">🚆 ${tr.transit}</span>
+          ${DAY_TRIPS.map(tr => {
+            const imgSrc = (tr.wiki && wikiCache[tr.wiki]) ? wikiCache[tr.wiki] : tr.img;
+            return `
+              <article class="editorial-card bg-white rounded-2xl border border-navy/10 overflow-hidden shadow-xs flex flex-col justify-between">
+                <div>
+                  <div class="relative aspect-[16/10] w-full overflow-hidden bg-navy/10">
+                    <img src="${imgSrc}" data-wiki="${tr.wiki}" alt="${tr.name}" loading="lazy" onerror="handleImgError(this, '🏰')" class="card-photo w-full h-full object-cover" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent"></div>
+                    <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[11px] font-bold text-navy">🚆 ${tr.transit}</span>
+                  </div>
+                  <div class="p-5">
+                    <h2 class="font-serif text-2xl font-bold text-navy mb-2">${tr.name}</h2>
+                    <p class="text-sm text-navy/75 leading-relaxed">${tr.desc[state.lang] || tr.desc.en}</p>
+                  </div>
                 </div>
-                <div class="p-5">
-                  <h2 class="font-serif text-2xl font-bold text-navy mb-2">${tr.name}</h2>
-                  <p class="text-sm text-navy/75 leading-relaxed">${tr.desc[state.lang] || tr.desc.en}</p>
+                <div class="px-5 pb-5 pt-3 border-t border-navy/5 flex gap-2">
+                  <a href="${mapsLink(tr)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3.5 py-2.5 rounded-xl bg-navy text-white text-xs font-bold hover:bg-navyLight transition">📍 ${t('openMaps')}</a>
+                  <a href="https://www.renfe.com/es/en" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-terracotta text-white text-xs font-bold hover:bg-terracottaDark transition">🚆 Renfe</a>
                 </div>
-              </div>
-              <div class="px-5 pb-5 pt-3 border-t border-navy/5 flex gap-2">
-                <a href="${mapsLink(tr)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3.5 py-2.5 rounded-xl bg-navy text-white text-xs font-bold hover:bg-navyLight transition">📍 ${t('openMaps')}</a>
-                <a href="https://www.renfe.com/es/en" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-terracotta text-white text-xs font-bold hover:bg-terracottaDark transition">🚆 Renfe</a>
-              </div>
-            </article>
-          `).join('')}
+              </article>
+            `;
+          }).join('')}
         </div>
       `;
     }
 
     // =========================================================================
-    // 10. SAVED FAVORITES DRAWER & PHOTO DETAIL MODAL
+    // 12. CART DRAWER, ORDER EXPORT & SAVED DRAWER
     // =========================================================================
+    function openCartDrawer() {
+      document.getElementById('cart-drawer').classList.remove('hidden');
+      renderCartDrawer();
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+
+    function buildOrderSummaryText() {
+      const lines = [
+        `Madrid Boutique Order — Calle Fuencarral 17 (The Key Host)`,
+        `Guest: ${state.guestName || 'Guest'} | Dates: ${state.stayDates || 'TBD'}`,
+        `Delivery: ${t(state.deliveryOpt)}`,
+        `---`
+      ];
+      state.cart.forEach(c => {
+        const item = MERCH_ITEMS.find(m => m.id === c.id);
+        if (!item) return;
+        const sizeStr = c.size ? ` (${c.size})` : '';
+        lines.push(`${c.qty}x ${item.name.en}${sizeStr} — €${item.price * c.qty}`);
+      });
+      lines.push(`---`);
+      lines.push(`Total: €${getCartTotal()}`);
+      if (state.specialReq) lines.push(`Note: ${state.specialReq}`);
+      return lines.join('\n');
+    }
+
+    function sendWhatsAppOrder() {
+      const text = encodeURIComponent(buildOrderSummaryText());
+      window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function copyAirbnbOrder() {
+      const ta = document.createElement('textarea');
+      ta.value = buildOrderSummaryText();
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(t('copiedOrder'));
+    }
+
+    function submitDemoOrder() {
+      const summary = buildOrderSummaryText();
+      closeCartDrawer();
+      const modal = document.getElementById('detail-modal');
+      const card = document.getElementById('detail-modal-card');
+      card.innerHTML = `
+        <div class="p-6 sm:p-7 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-3xl">🎉</span>
+            <button onclick="closeModal()" class="p-2 rounded-xl bg-cream text-navy">✕</button>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-navy">${t('orderConfirmedTitle')}</h3>
+          <p class="text-sm text-navy/75 leading-relaxed">${t('orderConfirmedDesc')}</p>
+          <pre class="text-xs bg-alabaster border border-navy/10 rounded-2xl p-4 whitespace-pre-wrap font-mono text-navy/85">${summary}</pre>
+          <button onclick="closeModal()" class="w-full py-3 rounded-xl bg-navy text-white text-xs font-bold">${t('closeLabel')}</button>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderCartDrawer() {
+      const body = document.getElementById('cart-drawer-body');
+      if (!state.cart.length) {
+        body.innerHTML = `<div class="text-center py-12 px-4 text-sm text-navy/60">${t('cartEmpty')}</div>`;
+        return;
+      }
+
+      const total = getCartTotal();
+      body.innerHTML = `
+        <div class="space-y-3">
+          ${state.cart.map((c, idx) => {
+            const item = MERCH_ITEMS.find(m => m.id === c.id);
+            if (!item) return '';
+            return `
+              <div class="bg-white rounded-2xl p-3.5 border border-navy/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <p class="font-serif font-bold text-sm text-navy truncate">${item.name[state.lang] || item.name.en}</p>
+                  <p class="text-xs text-navy/60">${c.size ? `${t('sizeLabel')}: ${c.size} • ` : ''}€${item.price} × ${c.qty} = <strong class="text-navy">€${item.price * c.qty}</strong></p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="updateCartQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-cream text-navy font-bold">−</button>
+                  <span class="w-5 text-center text-xs font-bold">${c.qty}</span>
+                  <button onclick="updateCartQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-navy text-white font-bold">+</button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-navy/10 space-y-3">
+          <label class="block text-xs font-bold text-navy">${t('deliveryTimingLabel')}</label>
+          <select onchange="state.deliveryOpt=this.value" class="w-full px-3 py-2 rounded-xl bg-alabaster border border-navy/15 text-xs text-navy">
+            <option value="delOpt1" ${state.deliveryOpt === 'delOpt1' ? 'selected' : ''}>${t('delOpt1')}</option>
+            <option value="delOpt2" ${state.deliveryOpt === 'delOpt2' ? 'selected' : ''}>${t('delOpt2')}</option>
+            <option value="delOpt3" ${state.deliveryOpt === 'delOpt3' ? 'selected' : ''}>${t('delOpt3')}</option>
+          </select>
+
+          <input type="text" value="${state.guestName}" oninput="state.guestName=this.value" placeholder="${t('guestNameLabel')}"
+            class="w-full px-3 py-2 rounded-xl bg-alabaster border border-navy/15 text-xs text-navy" />
+          <input type="text" value="${state.stayDates}" oninput="state.stayDates=this.value" placeholder="${t('stayDatesLabel')}"
+            class="w-full px-3 py-2 rounded-xl bg-alabaster border border-navy/15 text-xs text-navy" />
+          <input type="text" value="${state.specialReq}" oninput="state.specialReq=this.value" placeholder="${t('specialReqLabel')}"
+            class="w-full px-3 py-2 rounded-xl bg-alabaster border border-navy/15 text-xs text-navy" />
+
+          <div class="flex items-center justify-between pt-2 border-t border-navy/10">
+            <span class="font-bold text-sm text-navy">${t('totalLabel')}</span>
+            <span class="font-serif text-2xl font-bold text-terracotta">€${total}</span>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <button onclick="sendWhatsAppOrder()" class="w-full py-3 rounded-xl bg-sage hover:opacity-90 text-white text-xs font-bold transition">
+            💬 ${t('btnWhatsapp')}
+          </button>
+          <button onclick="copyAirbnbOrder()" class="w-full py-3 rounded-xl bg-navy hover:bg-navyLight text-white text-xs font-bold transition">
+            📋 ${t('btnCopyAirbnb')}
+          </button>
+          <button onclick="submitDemoOrder()" class="w-full py-2.5 rounded-xl bg-cream hover:bg-gold/25 text-navy text-xs font-bold transition">
+            ✨ ${t('btnDemoOrder')}
+          </button>
+        </div>
+      `;
+    }
+
     function openSavedDrawer() {
       document.getElementById('saved-drawer').classList.remove('hidden');
       renderSavedDrawer();
@@ -1999,24 +2817,28 @@
         return;
       }
 
-      body.innerHTML = items.map(item => `
-        <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-xs flex items-center gap-3.5">
-          <div class="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-navy/10">
-            <img src="${item.img}" alt="${item.name}" onerror="handleImgError(this, '${item.icon || '🇪🇸'}')" class="w-full h-full object-cover" />
-          </div>
-          <div class="flex-1 min-w-0">
-            <div class="flex items-start justify-between gap-2">
-              <h4 class="font-serif font-bold text-sm text-navy truncate">${item.name}</h4>
-              <button onclick="toggleFav('${item.id}')" class="text-[11px] font-bold text-terracotta hover:underline shrink-0">${t('savedRemove')}</button>
+      body.innerHTML = items.map(item => {
+        const imgSrc = (item.wiki && wikiCache[item.wiki]) ? wikiCache[item.wiki] : item.img;
+        return `
+          <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-xs flex items-center gap-3.5">
+            <div class="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-navy/10">
+              <img src="${imgSrc}" ${item.wiki ? `data-wiki="${item.wiki}"` : ''} alt="${item.name}" onerror="handleImgError(this, '${item.icon || '🇪🇸'}')" class="w-full h-full object-cover" />
             </div>
-            ${item.address ? `<p class="text-[11px] text-navy/60 truncate mt-0.5">${item.address}</p>` : ''}
-            <div class="flex gap-2 mt-2">
-              <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-navy text-white text-[11px] font-semibold">Maps</a>
-              ${item.phone ? `<a href="tel:${item.phone.replace(/\s+/g, '')}" class="px-2.5 py-1 rounded-lg bg-sand text-navy text-[11px] font-semibold">📞 ${t('callNow')}</a>` : ''}
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-serif font-bold text-sm text-navy truncate">${item.name}</h4>
+                <button onclick="toggleFav('${item.id}')" class="text-[11px] font-bold text-terracotta hover:underline shrink-0">${t('savedRemove')}</button>
+              </div>
+              ${item.address ? `<p class="text-[11px] text-navy/60 truncate mt-0.5">${item.address}</p>` : ''}
+              <div class="flex gap-2 mt-2">
+                <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-navy text-white text-[11px] font-semibold">Maps</a>
+                ${item.phone ? `<a href="tel:${item.phone.replace(/\s+/g, '')}" class="px-2.5 py-1 rounded-lg bg-cream text-navy text-[11px] font-semibold">📞 ${t('callNow')}</a>` : ''}
+              </div>
             </div>
           </div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
+      hydrateWikiImages();
     }
 
     function openDetailModal(id) {
@@ -2025,23 +2847,23 @@
       const modal = document.getElementById('detail-modal');
       const card = document.getElementById('detail-modal-card');
       const fav = isFav(item.id);
+      const imgSrc = (item.wiki && wikiCache[item.wiki]) ? wikiCache[item.wiki] : item.img;
 
       card.innerHTML = `
         <div class="relative h-56 sm:h-64 w-full bg-navy shrink-0">
-          <img src="${item.img}" alt="${item.name}" onerror="handleImgError(this, '${item.icon || '🇪🇸'}')" class="w-full h-full object-cover" />
+          <img src="${imgSrc}" ${item.wiki ? `data-wiki="${item.wiki}"` : ''} alt="${item.name}" onerror="handleImgError(this, '${item.icon || '🇪🇸'}')" class="w-full h-full object-cover" />
           <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/35 to-navy/25"></div>
           <button onclick="closeModal()" class="absolute top-4 right-4 p-2 rounded-full bg-white/90 hover:bg-white text-navy shadow-md transition" aria-label="${t('closeLabel')}">
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
           </button>
           <div class="absolute bottom-4 left-6 right-6 text-white">
-            ${item.badge ? `<span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-saffron text-navy mb-1.5">${item.badge}</span>` : ''}
+            ${item.badge ? `<span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold text-navy mb-1.5">${item.badge}</span>` : ''}
             <h3 class="font-serif text-2xl sm:text-3xl font-bold leading-tight">${item.name}</h3>
           </div>
         </div>
 
         <div class="p-6 overflow-y-auto space-y-4">
           <p class="text-sm sm:text-base text-navy/85 leading-relaxed">${item.desc[state.lang] || item.desc.en}</p>
-
           ${item.noReservations ? `<p class="text-xs font-bold text-terracotta bg-terracotta/10 px-3.5 py-2 rounded-xl">ℹ️ ${t('noteNoRes')}</p>` : ''}
 
           <div class="space-y-2 text-sm bg-alabaster rounded-2xl p-4 border border-navy/10">
@@ -2050,20 +2872,17 @@
           </div>
 
           <div class="flex flex-wrap gap-2 pt-1">
-            <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-3 rounded-xl bg-navy text-white text-xs font-bold hover:bg-navyLight transition">
-              📍 ${t('openMaps')}
-            </a>
-            ${item.website ? `<a href="${item.website}" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-olive text-white text-xs font-bold hover:opacity-90 transition">🌐 ${t('visitSite')}</a>` : ''}
+            <a href="${mapsLink(item)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-3 rounded-xl bg-navy text-white text-xs font-bold hover:bg-navyLight transition">📍 ${t('openMaps')}</a>
+            ${item.website ? `<a href="${item.website}" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-sage text-white text-xs font-bold hover:opacity-90 transition">🌐 ${t('visitSite')}</a>` : ''}
             ${item.ig ? `<a href="https://instagram.com/${item.ig}" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-terracotta/15 text-terracotta text-xs font-bold">@${item.ig}</a>` : ''}
-            <button onclick="toggleFav('${item.id}'); openDetailModal('${item.id}');" class="px-4 py-3 rounded-xl border border-navy/15 bg-white text-sm font-bold text-navy">
-              ${fav ? '❤️' : '🤍'}
-            </button>
+            <button onclick="toggleFav('${item.id}'); openDetailModal('${item.id}');" class="px-4 py-3 rounded-xl border border-navy/15 bg-white text-sm font-bold text-navy">${fav ? '❤️' : '🤍'}</button>
           </div>
         </div>
       `;
 
       modal.classList.remove('hidden');
       modal.classList.add('flex');
+      hydrateWikiImages();
     }
 
     function closeModal() {
@@ -2073,7 +2892,7 @@
     }
 
     // =========================================================================
-    // 11. INITIALIZATION
+    // 13. INITIALIZATION
     // =========================================================================
     function renderAll() {
       renderStaticI18n();
@@ -2086,6 +2905,7 @@
       if (e.key === 'Escape') {
         closeModal();
         closeSavedDrawer();
+        closeCartDrawer();
       }
     });
 
